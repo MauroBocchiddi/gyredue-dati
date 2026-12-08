@@ -1,5 +1,5 @@
 {
-  "versione": 1,
+  "versione": 2,
   "aggiornato": "2026-12-08",
   "nota": "Prezzi indicativi: verifica prima di cambiare.",
   "servizi": [
@@ -494,6 +494,375 @@
           "Niente analisi con l’AI"
         ],
         "sito": "https://connect.garmin.com"
+      }
+    },
+    {
+      "chiave": "netflix",
+      "tuo": [
+        "Film e serie senza pubblicità",
+        "Download per vederli offline"
+      ],
+      "gratis": {
+        "nome": "RaiPlay",
+        "descrizione": "Film, serie e programmi Rai in streaming",
+        "pro": [
+          "Gratis, serve solo un account",
+          "Tante serie e film italiani"
+        ],
+        "contro": [
+          "Catalogo internazionale più piccolo",
+          "Poche serie in esclusiva"
+        ],
+        "sito": "https://www.raiplay.it",
+        "app": "https://apps.apple.com/it/app/id501323740"
+      },
+      "menoCaro": {
+        "nome": "Netflix con pubblicità",
+        "descrizione": "Lo stesso Netflix, con qualche spot",
+        "allAnno": 95.88,
+        "prezzo": "circa 7,99 € al mese",
+        "pro": [
+          "Stesso catalogo quasi al completo",
+          "Full HD su due dispositivi"
+        ],
+        "contro": [
+          "Pubblicità prima e durante i contenuti",
+          "Niente download offline"
+        ],
+        "sito": "https://www.netflix.com/it/",
+        "app": "https://apps.apple.com/it/app/id363590051"
+      }
+    },
+    {
+      "chiave": "disney",
+      "alias": [
+        "disney+"
+      ],
+      "tuo": [
+        "Disney, Pixar, Marvel e Star Wars",
+        "Senza pubblicità"
+      ],
+      "gratis": {
+        "nome": "Pluto TV",
+        "descrizione": "Canali e film gratis con pubblicità",
+        "pro": [
+          "Gratis, senza account",
+          "Tanti canali tematici"
+        ],
+        "contro": [
+          "Niente Disney, Marvel o Pixar",
+          "Pubblicità frequente"
+        ],
+        "sito": "https://pluto.tv/it",
+        "app": "https://apps.apple.com/it/app/id751712884"
+      },
+      "menoCaro": {
+        "nome": "Disney+ con pubblicità",
+        "descrizione": "Lo stesso catalogo, con qualche spot",
+        "allAnno": 83.88,
+        "prezzo": "circa 6,99 € al mese",
+        "pro": [
+          "Stesso catalogo",
+          "Stessa app"
+        ],
+        "contro": [
+          "Pubblicità durante i contenuti",
+          "Niente download offline"
+        ],
+        "sito": "https://www.disneyplus.com/it-it",
+        "app": "https://apps.apple.com/it/app/id1446075923"
+      }
+    },
+    {
+      "chiave": "spotify",
+      "tuo": [
+        "Musica senza pubblicità",
+        "Brani in qualsiasi ordine e offline"
+      ],
+      "gratis": {
+        "nome": "Spotify Free",
+        "descrizione": "Spotify senza abbonamento",
+        "pro": [
+          "Gratis, stesse playlist",
+          "Stessa app, niente da reinstallare"
+        ],
+        "contro": [
+          "Pubblicità tra i brani",
+          "Niente ascolto offline"
+        ],
+        "sito": "https://www.spotify.com/it/",
+        "app": "https://apps.apple.com/it/app/id324684580"
+      }
+    },
+    {
+      "chiave": "apple music",
+      "tuo": [
+        "Musica senza pubblicità",
+        "Audio spaziale e testi in tempo reale"
+      ],
+      "gratis": {
+        "nome": "Spotify Free",
+        "descrizione": "Musica gratis con pubblicità",
+        "pro": [
+          "Gratis, catalogo enorme",
+          "Playlist e podcast"
+        ],
+        "contro": [
+          "Pubblicità tra i brani",
+          "Niente ascolto offline",
+          "Devi rifare le playlist"
+        ],
+        "sito": "https://www.spotify.com/it/",
+        "app": "https://apps.apple.com/it/app/id324684580"
+      }
+    },
+    {
+      "chiave": "youtube premium",
+      "tuo": [
+        "Video senza pubblicità",
+        "YouTube Music e riproduzione in background"
+      ],
+      "gratis": {
+        "nome": "YouTube gratuito",
+        "descrizione": "YouTube con la pubblicità",
+        "pro": [
+          "Gratis, stessi video",
+          "Stessa app"
+        ],
+        "contro": [
+          "Pubblicità nei video",
+          "Niente riproduzione a schermo spento"
+        ],
+        "sito": "https://www.youtube.com",
+        "app": "https://apps.apple.com/it/app/id544007664"
+      },
+      "menoCaro": {
+        "nome": "YouTube Premium Lite",
+        "descrizione": "Quasi tutti i video senza pubblicità",
+        "allAnno": 95.88,
+        "prezzo": "circa 7,99 € al mese",
+        "pro": [
+          "Niente pubblicità nella maggior parte dei video",
+          "Stessa app"
+        ],
+        "contro": [
+          "Non include YouTube Music Premium",
+          "Pubblicità sui video musicali"
+        ],
+        "sito": "https://www.youtube.com/premium",
+        "app": "https://apps.apple.com/it/app/id544007664"
+      }
+    },
+    {
+      "chiave": "amazon prime",
+      "alias": [
+        "prime video"
+      ],
+      "tuo": [
+        "Spedizioni veloci gratuite",
+        "Prime Video e altri vantaggi"
+      ],
+      "menoCaro": {
+        "nome": "Prime con pagamento annuale",
+        "descrizione": "Lo stesso Prime, pagato una volta l’anno",
+        "allAnno": 49.9,
+        "prezzo": "49,90 € all’anno",
+        "pro": [
+          "Stessi vantaggi",
+          "Costa meno di dodici mesi singoli"
+        ],
+        "contro": [
+          "Paghi tutto in una volta",
+          "Conviene solo se lo tieni tutto l’anno"
+        ],
+        "sito": "https://www.amazon.it/prime",
+        "app": "https://apps.apple.com/it/app/id545519333"
+      }
+    },
+    {
+      "chiave": "google one",
+      "tuo": [
+        "Spazio extra per foto, Gmail e Drive",
+        "Condivisione con la famiglia"
+      ],
+      "gratis": {
+        "nome": "Piano gratuito di Google",
+        "descrizione": "15 GB inclusi con l’account Google",
+        "pro": [
+          "Gratis, senza cambiare nulla"
+        ],
+        "contro": [
+          "Solo 15 GB tra Gmail, Drive e Foto",
+          "Si riempie presto con le foto"
+        ],
+        "guida": "https://support.google.com/googleone/answer/6374282?hl=it"
+      },
+      "menoCaro": {
+        "nome": "Google One annuale",
+        "descrizione": "Lo stesso piano, pagato una volta l’anno",
+        "allAnno": 19.99,
+        "prezzo": "circa 19,99 € all’anno",
+        "pro": [
+          "Stesso spazio",
+          "Circa due mesi gratis rispetto al mensile"
+        ],
+        "contro": [
+          "Paghi tutto in una volta"
+        ],
+        "guida": "https://support.google.com/googleone/answer/6374282?hl=it",
+        "app": "https://apps.apple.com/it/app/id1451784328"
+      }
+    },
+    {
+      "chiave": "apple tv",
+      "tuo": [
+        "Serie e film originali Apple",
+        "Senza pubblicità"
+      ],
+      "gratis": {
+        "nome": "RaiPlay",
+        "descrizione": "Film, serie e programmi Rai in streaming",
+        "pro": [
+          "Gratis, serve solo un account",
+          "Tante serie e film italiani"
+        ],
+        "contro": [
+          "Niente serie originali Apple",
+          "Catalogo diverso"
+        ],
+        "sito": "https://www.raiplay.it",
+        "app": "https://apps.apple.com/it/app/id501323740"
+      }
+    },
+    {
+      "chiave": "duolingo",
+      "tuo": [
+        "Niente pubblicità",
+        "Vite illimitate e ripasso degli errori"
+      ],
+      "gratis": {
+        "nome": "Duolingo gratuito",
+        "descrizione": "Le stesse lezioni senza abbonamento",
+        "pro": [
+          "Gratis, stessi corsi",
+          "Stessa app e stessi progressi"
+        ],
+        "contro": [
+          "Pubblicità dopo le lezioni",
+          "Vite limitate quando sbagli"
+        ],
+        "sito": "https://www.duolingo.com",
+        "app": "https://apps.apple.com/it/app/id570060128"
+      }
+    },
+    {
+      "chiave": "chatgpt",
+      "alias": [
+        "openai"
+      ],
+      "tuo": [
+        "Limiti di uso più alti",
+        "Modelli e funzioni avanzate"
+      ],
+      "gratis": {
+        "nome": "Piano gratuito di ChatGPT",
+        "descrizione": "ChatGPT senza abbonamento",
+        "pro": [
+          "Gratis",
+          "Stessa app e stesse chat"
+        ],
+        "contro": [
+          "Limiti di uso più bassi",
+          "Funzioni avanzate limitate"
+        ],
+        "sito": "https://chatgpt.com",
+        "app": "https://apps.apple.com/it/app/id6448311069"
+      },
+      "menoCaro": {
+        "nome": "ChatGPT Go",
+        "descrizione": "Il piano sotto a Plus",
+        "allAnno": 95.88,
+        "prezzo": "circa 7,99 € al mese",
+        "pro": [
+          "Molto più uso del piano gratuito",
+          "Stessa app"
+        ],
+        "contro": [
+          "Meno funzioni avanzate di Plus",
+          "Limiti più bassi"
+        ],
+        "sito": "https://chatgpt.com",
+        "app": "https://apps.apple.com/it/app/id6448311069"
+      }
+    },
+    {
+      "chiave": "microsoft 365",
+      "alias": [
+        "office 365",
+        "office"
+      ],
+      "tuo": [
+        "Word, Excel e PowerPoint completi",
+        "1 TB su OneDrive"
+      ],
+      "gratis": {
+        "nome": "Office sul web",
+        "descrizione": "Word, Excel e PowerPoint gratis nel browser",
+        "pro": [
+          "Gratis con un account Microsoft",
+          "Apre e salva i file Office"
+        ],
+        "contro": [
+          "Meno funzioni delle app complete",
+          "Solo 5 GB su OneDrive"
+        ],
+        "sito": "https://www.office.com",
+        "app": "https://apps.apple.com/it/app/id541164041"
+      }
+    },
+    {
+      "chiave": "figma",
+      "tuo": [
+        "Progetti e pagine illimitati",
+        "Librerie condivise con il team"
+      ],
+      "gratis": {
+        "nome": "Figma Starter",
+        "descrizione": "Il piano gratuito di Figma",
+        "pro": [
+          "Gratis, stesso editor",
+          "Niente da imparare di nuovo"
+        ],
+        "contro": [
+          "Pochi file di progetto",
+          "Niente librerie condivise"
+        ],
+        "sito": "https://www.figma.com/pricing/",
+        "app": "https://apps.apple.com/it/app/id1152747299"
+      }
+    },
+    {
+      "chiave": "kindle unlimited",
+      "alias": [
+        "kindle"
+      ],
+      "tuo": [
+        "Migliaia di ebook inclusi",
+        "Si leggono su qualsiasi dispositivo"
+      ],
+      "gratis": {
+        "nome": "MLOL",
+        "descrizione": "Ebook in prestito dalla tua biblioteca",
+        "pro": [
+          "Gratis con la tessera della biblioteca",
+          "Anche giornali e riviste"
+        ],
+        "contro": [
+          "Prestiti limitati e a tempo",
+          "Alcuni titoli hanno la coda"
+        ],
+        "sito": "https://www.medialibrary.it",
+        "app": "https://apps.apple.com/it/app/id1516845341"
       }
     }
   ]
