@@ -1,0 +1,500 @@
+{
+  "versione": 1,
+  "aggiornato": "2026-12-08",
+  "nota": "Prezzi indicativi: verifica prima di cambiare.",
+  "servizi": [
+    {
+      "chiave": "adobe",
+      "tuo": [
+        "Firma, moduli e archivio cloud Adobe",
+        "Tutti gli strumenti di modifica"
+      ],
+      "gratis": {
+        "nome": "PDFgear",
+        "descrizione": "Editor PDF gratuito",
+        "pro": [
+          "Gratis, senza limiti di pagine",
+          "Modifica, unisce e comprime i PDF",
+          "Riconoscimento del testo (OCR)"
+        ],
+        "contro": [
+          "Meno strumenti di firma e archivio cloud",
+          "Interfaccia più essenziale"
+        ],
+        "sito": "https://www.pdfgear.com",
+        "app": "https://apps.apple.com/it/app/id6465897558"
+      }
+    },
+    {
+      "chiave": "sygic",
+      "tuo": [
+        "Traffico in tempo reale",
+        "Avvisi lungo la strada"
+      ],
+      "gratis": {
+        "nome": "Organic Maps",
+        "descrizione": "Navigazione offline, senza pubblicità",
+        "pro": [
+          "Gratis e senza account",
+          "Mappe offline complete"
+        ],
+        "contro": [
+          "Niente traffico in tempo reale",
+          "Meno avvisi lungo la strada"
+        ],
+        "sito": "https://organicmaps.app",
+        "app": "https://apps.apple.com/it/app/id1567437057"
+      }
+    },
+    {
+      "chiave": "citymapper",
+      "tuo": [
+        "Dettagli su uscite e carrozze",
+        "Sveglia di arrivo"
+      ],
+      "gratis": {
+        "nome": "Mappe di Apple o Google",
+        "descrizione": "Trasporti pubblici già sul telefono",
+        "pro": [
+          "Gratis, nessuna installazione",
+          "Orari e percorsi in molte città"
+        ],
+        "contro": [
+          "Meno dettagli su uscite e carrozze",
+          "Niente sveglia di arrivo"
+        ],
+        "app": "https://apps.apple.com/it/app/id585027354"
+      }
+    },
+    {
+      "chiave": "habitify",
+      "tuo": [
+        "Statistiche e serie di giorni",
+        "Grafici sulle abitudini"
+      ],
+      "gratis": {
+        "nome": "Promemoria di Apple",
+        "descrizione": "Abitudini con ripetizioni giornaliere",
+        "pro": [
+          "Gratis e già nell’iPhone",
+          "Notifiche ricorrenti"
+        ],
+        "contro": [
+          "Poche statistiche e serie di giorni",
+          "Niente grafici sulle abitudini"
+        ]
+      }
+    },
+    {
+      "chiave": "hidratespark",
+      "tuo": [
+        "Bottiglia che registra da sola",
+        "Promemoria per bere"
+      ],
+      "gratis": {
+        "nome": "Salute di Apple",
+        "descrizione": "Registro dell’acqua a mano",
+        "pro": [
+          "Gratis e integrato",
+          "Si collega agli altri dati di Salute"
+        ],
+        "contro": [
+          "Niente bottiglia che registra da sola",
+          "Va inserito a mano"
+        ]
+      }
+    },
+    {
+      "chiave": "intervalcoach",
+      "tuo": [
+        "Coaching automatico",
+        "Interfaccia semplice"
+      ],
+      "gratis": {
+        "nome": "Intervals.icu",
+        "descrizione": "Analisi e piano di allenamento",
+        "pro": [
+          "Gratuito, con supporto volontario",
+          "Analisi complete di potenza"
+        ],
+        "contro": [
+          "Interfaccia più complessa",
+          "Meno coaching automatico"
+        ],
+        "sito": "https://intervals.icu"
+      }
+    },
+    {
+      "chiave": "myfitnesspal",
+      "tuo": [
+        "Database di prodotti molto ampio",
+        "Scansione dei codici a barre"
+      ],
+      "gratis": {
+        "nome": "Cronometer",
+        "descrizione": "Diario alimentare dettagliato",
+        "pro": [
+          "Diario gratuito completo",
+          "Valori nutrizionali molto precisi"
+        ],
+        "contro": [
+          "Alcune funzioni a pagamento",
+          "Meno prodotti italiani"
+        ],
+        "sito": "https://cronometer.com",
+        "app": "https://apps.apple.com/it/app/id1145935738"
+      }
+    },
+    {
+      "chiave": "nordpass",
+      "alias": [
+        "nord pass"
+      ],
+      "tuo": [
+        "Interfaccia curata",
+        "Funzioni di sicurezza avanzate"
+      ],
+      "gratis": {
+        "nome": "Bitwarden",
+        "descrizione": "Gestore di password open source",
+        "pro": [
+          "Gratis, con sincronizzazione illimitata",
+          "Codice aperto e verificabile"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Funzioni familiari a pagamento"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744"
+      },
+      "menoCaro": {
+        "nome": "Bitwarden Premium",
+        "descrizione": "Stesso tipo di servizio, molto più economico",
+        "allAnno": 10,
+        "prezzo": "circa 10 € all’anno",
+        "pro": [
+          "Sincronizzazione illimitata",
+          "Autenticatore e controllo delle password"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Meno strumenti di sicurezza extra"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744"
+      }
+    },
+    {
+      "chiave": "nordvpn",
+      "alias": [
+        "nord vpn"
+      ],
+      "tuo": [
+        "Molti server nel mondo",
+        "Velocità alta"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085"
+      }
+    },
+    {
+      "chiave": "overcast",
+      "tuo": [
+        "Smart Speed e Voice Boost",
+        "Controlli avanzati sulla riproduzione"
+      ],
+      "gratis": {
+        "nome": "Podcast di Apple",
+        "descrizione": "App podcast già nell’iPhone",
+        "pro": [
+          "Gratis e integrata",
+          "Sincronizza con gli altri dispositivi Apple"
+        ],
+        "contro": [
+          "Niente Smart Speed e Voice Boost",
+          "Meno controlli sulla riproduzione"
+        ]
+      }
+    },
+    {
+      "chiave": "pillow",
+      "tuo": [
+        "Analisi del sonno dettagliate",
+        "Consigli personalizzati"
+      ],
+      "gratis": {
+        "nome": "Salute di Apple",
+        "descrizione": "Sonno con Apple Watch",
+        "pro": [
+          "Gratis, senza abbonamento",
+          "Dati di sonno nell’app Salute"
+        ],
+        "contro": [
+          "Meno analisi e consigli",
+          "Serve l’Apple Watch di notte"
+        ]
+      }
+    },
+    {
+      "chiave": "procamera",
+      "tuo": [
+        "Controlli manuali completi",
+        "Strumenti di modifica"
+      ],
+      "gratis": {
+        "nome": "Fotocamera di iPhone",
+        "descrizione": "App fotocamera integrata",
+        "pro": [
+          "Gratis e sempre pronta",
+          "ProRAW sui modelli Pro"
+        ],
+        "contro": [
+          "Meno controlli manuali",
+          "Poche opzioni di modifica nell’app"
+        ]
+      }
+    },
+    {
+      "chiave": "strava",
+      "tuo": [
+        "Social e amici",
+        "Segmenti e classifiche"
+      ],
+      "gratis": {
+        "nome": "Garmin Connect",
+        "descrizione": "Attività e statistiche del tuo Garmin",
+        "pro": [
+          "Gratis, con i dati Garmin completi",
+          "Mappe e statistiche dettagliate"
+        ],
+        "contro": [
+          "Meno social e meno segmenti",
+          "Meno amici con cui confrontarsi"
+        ],
+        "sito": "https://connect.garmin.com",
+        "app": "https://apps.apple.com/it/app/id583446403"
+      }
+    },
+    {
+      "chiave": "tp-link",
+      "tuo": [
+        "Video salvati nel cloud",
+        "Archivio anche fuori casa"
+      ],
+      "gratis": {
+        "nome": "Registrazione su scheda microSD",
+        "descrizione": "Salvi i video nella telecamera",
+        "pro": [
+          "Gratis, niente cloud",
+          "I video restano a casa tua"
+        ],
+        "contro": [
+          "Video persi se la rubano",
+          "Niente archivio fuori casa"
+        ]
+      }
+    },
+    {
+      "chiave": "wikiloc",
+      "tuo": [
+        "Tante tracce della community",
+        "Uso intuitivo"
+      ],
+      "gratis": {
+        "nome": "OsmAnd",
+        "descrizione": "Mappe di sentieri offline",
+        "pro": [
+          "Base gratuita, mappe offline",
+          "Dati OpenStreetMap molto dettagliati"
+        ],
+        "contro": [
+          "Meno tracce condivise dalla community",
+          "Uso meno intuitivo"
+        ],
+        "sito": "https://osmand.net",
+        "app": "https://apps.apple.com/it/app/id934850257"
+      }
+    },
+    {
+      "chiave": "komoot",
+      "tuo": [
+        "Pianificazione guidata",
+        "Itinerari della community"
+      ],
+      "gratis": {
+        "nome": "Mapy.com",
+        "descrizione": "Mappe e percorsi gratuiti",
+        "pro": [
+          "Gratis, con mappe offline",
+          "Buoni sentieri e piste ciclabili"
+        ],
+        "contro": [
+          "Pianificazione meno guidata",
+          "Meno itinerari della community"
+        ],
+        "sito": "https://mapy.com",
+        "app": "https://apps.apple.com/it/app/id411411020"
+      }
+    },
+    {
+      "chiave": "icloud",
+      "tuo": [
+        "200 GB di spazio",
+        "Backup completo dell’iPhone"
+      ],
+      "gratis": {
+        "nome": "Piano gratuito di iCloud",
+        "descrizione": "5 GB inclusi con l’ID Apple",
+        "pro": [
+          "Gratis, senza cambiare nulla"
+        ],
+        "contro": [
+          "Solo 5 GB, bastano poche foto",
+          "Spesso non basta per il backup"
+        ],
+        "guida": "https://support.apple.com/it-it/108318"
+      },
+      "menoCaro": {
+        "nome": "iCloud+ 50 GB",
+        "descrizione": "Il piano più piccolo di Apple",
+        "allAnno": 11.88,
+        "prezzo": "0,99 € al mese",
+        "pro": [
+          "Stesso servizio Apple",
+          "Backup dell’iPhone più leggero"
+        ],
+        "contro": [
+          "Solo 50 GB invece di 200",
+          "Può non bastare con molte foto"
+        ],
+        "guida": "https://support.apple.com/it-it/108318"
+      }
+    },
+    {
+      "chiave": "anthropic",
+      "alias": [
+        "claude"
+      ],
+      "tuo": [
+        "Limiti di uso molto alti",
+        "Funzioni avanzate e modelli migliori"
+      ],
+      "gratis": {
+        "nome": "Piano gratuito di Claude",
+        "descrizione": "Claude senza abbonamento",
+        "pro": [
+          "Gratis, senza carta",
+          "Stessa app e stesso stile"
+        ],
+        "contro": [
+          "Limiti di uso più bassi",
+          "Funzioni avanzate escluse"
+        ],
+        "sito": "https://claude.ai",
+        "app": "https://apps.apple.com/it/app/id6473753684"
+      },
+      "menoCaro": {
+        "nome": "Claude Pro",
+        "descrizione": "Il piano sotto a Max",
+        "allAnno": 264,
+        "prezzo": "22 € al mese",
+        "pro": [
+          "Stessa app e stesso Claude",
+          "Molto più uso del piano gratuito"
+        ],
+        "contro": [
+          "Limiti di uso più bassi di Max",
+          "Meno margine nelle sessioni lunghe"
+        ],
+        "sito": "https://claude.ai",
+        "app": "https://apps.apple.com/it/app/id6473753684"
+      }
+    },
+    {
+      "chiave": "gemini",
+      "tuo": [
+        "Limiti di uso più alti",
+        "Modelli e funzioni avanzate"
+      ],
+      "gratis": {
+        "nome": "Gemini gratuito",
+        "descrizione": "Versione senza abbonamento",
+        "pro": [
+          "Gratis con l’account Google",
+          "Va bene per l’uso di tutti i giorni"
+        ],
+        "contro": [
+          "Limiti di uso più bassi",
+          "Funzioni avanzate escluse"
+        ],
+        "sito": "https://gemini.google.com",
+        "app": "https://apps.apple.com/it/app/id6477489729"
+      }
+    },
+    {
+      "chiave": "obsidian",
+      "tuo": [
+        "Cronologia delle versioni",
+        "Nessun conflitto tra dispositivi"
+      ],
+      "gratis": {
+        "nome": "Sincronizzazione con iCloud Drive",
+        "descrizione": "Le note restano file normali",
+        "pro": [
+          "Gratis, usi iCloud che hai già",
+          "Nessun servizio in più"
+        ],
+        "contro": [
+          "Può creare copie in conflitto",
+          "Niente cronologia delle versioni"
+        ]
+      },
+      "menoCaro": {
+        "nome": "Solo Obsidian Sync",
+        "descrizione": "La sincronizzazione senza il resto",
+        "allAnno": 45,
+        "prezzo": "circa 45 € all’anno",
+        "pro": [
+          "Sincronizzazione e cronologia versioni",
+          "Nessun conflitto tra dispositivi"
+        ],
+        "contro": [
+          "Niente pubblicazione online delle note"
+        ],
+        "sito": "https://obsidian.md/sync"
+      }
+    },
+    {
+      "chiave": "garmin connect",
+      "tuo": [
+        "Report e consigli avanzati",
+        "Analisi con intelligenza artificiale"
+      ],
+      "gratis": {
+        "nome": "Garmin Connect base",
+        "descrizione": "Il piano senza Connect+",
+        "pro": [
+          "Gratis, tutte le metriche di base",
+          "Allenamenti e sonno inclusi"
+        ],
+        "contro": [
+          "Senza report e consigli avanzati",
+          "Niente analisi con l’AI"
+        ],
+        "sito": "https://connect.garmin.com"
+      }
+    }
+  ]
+}
