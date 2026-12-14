@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyre Due · Guida</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+         background: #f5f5f7; color: #1d1d1f; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #000; color: #f5f5f7; }
+    .card, details { background: #161616 !important; }
+    .pill { border-color: #3a3a3d !important; color: #c7c7cc !important; }
+    .pill.on { background: #fff !important; color: #000 !important; border-color: #fff !important; }
+    .num { border-color: #3a3a3d !important; }
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: -0.5px; }
+  .data { color: #86868b; margin: 0 0 28px; }
+  .card { background: #fff; border-radius: 18px; padding: 20px 22px; margin-bottom: 14px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  h3 { font-size: 13px; letter-spacing: .8px; text-transform: uppercase; color: #86868b; margin: 30px 4px 10px; }
+  p, li { margin: 0 0 8px; }
+  ul { padding-left: 20px; margin: 0; }
+  a { color: #e8673c; }
+  .riga { padding: 6px 0; }
+  .riga b { display: block; }
+  .riga span { display: block; color: #86868b; font-size: 16px; }
+  .pills { display: flex; gap: 8px; margin: 0 0 12px; }
+  .pill { flex: 1; height: 44px; border-radius: 22px; border: 1.5px solid #d2d2d7; background: none; font: 600 16px -apple-system, sans-serif; color: #6e6e73; cursor: pointer; }
+  .pill.on { background: #1d1d1f; color: #fff; border-color: #1d1d1f; }
+  details { background: #fff; border-radius: 18px; margin-bottom: 8px; }
+  summary { list-style: none; cursor: pointer; padding: 15px 20px; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: ""; width: 8px; height: 8px; border-right: 2px solid #86868b; border-bottom: 2px solid #86868b; transform: rotate(45deg); margin: 0 4px 4px 12px; transition: transform .2s; flex: none; }
+  details[open] summary::after { transform: rotate(-135deg); margin-bottom: -6px; }
+  ol { list-style: none; padding: 0 20px 4px; margin: 0; counter-reset: p; }
+  ol li { counter-increment: p; display: flex; gap: 10px; align-items: baseline; }
+  ol li::before { content: counter(p); flex: none; width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid #d2d2d7; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; position: relative; top: 1px; }
+  .nota { color: #86868b; padding: 0 20px 16px; margin: 0; font-size: 16px; }
+  .gruppo[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Guida di Gyre Due</h1>
+  <p class="data">Come si usa l'app, passo per passo</p>
+
+  <div class="card">
+    <h2>Le spese che tornano</h2>
+    <p>Gyre Due tiene in ordine cinque tipi di spesa:</p>
+    <div class="riga"><b>Rinnovi</b><span>Abbonamenti che si rinnovano</span></div>
+    <div class="riga"><b>Acquisti</b><span>Spese singole o che si ripetono</span></div>
+    <div class="riga"><b>Rate</b><span>Pagamenti a rate</span></div>
+    <div class="riga"><b>Utenze</b><span>Luce, gas, acqua, internet</span></div>
+    <div class="riga"><b>Carburante</b><span>Pieni, prezzo al litro e consumi</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Cinque pagine</h2>
+    <p>Ogni icona della barra in basso apre una pagina:</p>
+    <div class="riga"><b>A breve</b><span>Cosa arriva nei prossimi giorni</span></div>
+    <div class="riga"><b>Abbonamenti</b><span>Tutte le spese, voce per voce</span></div>
+    <div class="riga"><b>Spesa</b><span>Quanto spendi e dove</span></div>
+    <div class="riga"><b>Budget</b><span>Quanto ti resta nel mese</span></div>
+    <div class="riga"><b>Risparmio</b><span>Quanto risparmi disdicendo</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Il tasto +</h2>
+    <p>In alto, accanto al profilo. Da qui aggiungi una spesa a mano, da un testo copiato (una mail, una ricevuta, un SMS) o con l'IA a partire da uno screenshot.</p>
+    <p>Per vedere subito l'app piena, alla prima apertura tocca «Oppure prova con dati di esempio».</p>
+  </div>
+
+  <h3>Come si fa?</h3>
+  <div class="pills" role="tablist">
+    <button class="pill on" data-g="generale" role="tab">Generale</button>
+    <button class="pill" data-g="rate" role="tab">Rate</button>
+    <button class="pill" data-g="utenze" role="tab">Utenze</button>
+  </div>
+
+  <div class="gruppo" id="generale">
+    <details><summary>Aggiungere una spesa</summary><ol>
+      <li>Tocca il + in alto.</li><li>Scegli «Aggiungi a mano».</li><li>Scegli il tipo e scrivi nome, importo e data.</li><li>Tocca «Salva».</li></ol>
+      <p class="nota">Con «Importa da testo» o «Importa con IA» il modulo si compila da solo.</p></details>
+    <details><summary>Modificare una spesa</summary><ol>
+      <li>In Abbonamenti tocca la riga della spesa.</li><li>Cambia quello che serve.</li><li>Tocca «Salva».</li></ol></details>
+    <details><summary>Eliminare una spesa</summary><ol>
+      <li>Scorri la riga verso destra.</li><li>Tocca «Elimina».</li><li>Tocca ancora per confermare.</li></ol>
+      <p class="nota">Subito dopo puoi toccare «Annulla» nell'avviso in basso.</p></details>
+    <details><summary>Disdire un abbonamento</summary><ol>
+      <li>Tocca «Disdici» sotto la riga.</li><li>«Apri pagina» ti porta alla disdetta del servizio.</li><li>Fatto? Tocca «Ho disdetto».</li></ol>
+      <p class="nota">Resta attivo fino alla scadenza e passa in Risparmio.</p></details>
+    <details><summary>Budget, blocco e backup</summary><ol>
+      <li>Tocca il tasto del profilo in alto.</li><li>«Budget del mese»: quanto vuoi spendere.</li><li>«Blocco con codice» e «Backup automatico»: si accendono con l'interruttore.</li></ol></details>
+  </div>
+
+  <div class="gruppo" id="rate" hidden>
+    <details><summary>Inserire una rata</summary><ol>
+      <li>Tocca il + › «Aggiungi a mano» › «A rate».</li><li>Pagato a: la finanziaria che incassa le rate.</li><li>Acquisto: cosa hai comprato.</li><li>Importo: quello di una sola rata.</li><li>Numero di rate e quante ne hai già pagate.</li></ol>
+      <p class="nota">Nell'elenco la rata si vede con il nome di quello che hai comprato.</p></details>
+    <details><summary>Segnare una rata pagata</summary><ol>
+      <li>In Abbonamenti scorri la riga verso sinistra.</li><li>Tocca «Pagato».</li><li>Sbagliato? Tocca «Annulla» nell'avviso in basso.</li></ol>
+      <p class="nota">Oppure in A breve tocca la rata e poi «Segna la rata pagata».</p></details>
+    <details><summary>Prima o ultima diversa</summary><ol>
+      <li>Nel modulo accendi «Una rata diversa».</li><li>Scegli «Prima» o «Ultima».</li><li>Scrivi il suo importo.</li></ol></details>
+    <details><summary>Quanto manca da pagare</summary><ol>
+      <li>Apri la rata: i pallini mostrano le rate pagate e quelle da pagare.</li><li>In Risparmio, «Rate in corso» mostra il debito che resta, mese per mese.</li></ol></details>
+  </div>
+
+  <div class="gruppo" id="utenze" hidden>
+    <details><summary>Fissa o a consumo</summary><ol>
+      <li>Fissa: lo stesso importo ogni volta, per esempio internet.</li><li>A consumo: l'importo cambia, per esempio luce, gas e acqua.</li><li>Nel modulo accendi «A consumo» e scrivi un importo stimato.</li></ol></details>
+    <details><summary>Quando arriva la bolletta</summary><ol>
+      <li>In Abbonamenti scorri la riga verso sinistra e tocca «Pagato».</li><li>Oppure in A breve tocca l'utenza e poi «Segna la bolletta pagata».</li><li>Scrivi l'importo vero della bolletta.</li></ol>
+      <p class="nota">Puoi dividerla in voci, per esempio canone e consumi.</p></details>
+    <details><summary>Correggere una bolletta</summary><ol>
+      <li>In Abbonamenti tocca la riga dell'utenza.</li><li>Nello storico tocca la bolletta da correggere.</li><li>Cambia l'importo e tocca «Salva».</li></ol></details>
+    <details><summary>Il segno ~</summary><ol>
+      <li>«~» davanti all'importo vuol dire che è stimato.</li><li>Sparisce quando scrivi l'importo vero della bolletta.</li></ol></details>
+  </div>
+
+  <h3>Altro</h3>
+  <div class="card">
+    <h2>Nell'app</h2>
+    <p>La stessa guida è in Impostazioni › Guida › «Come si fa?». Lì puoi anche rivedere le pagine del benvenuto.</p>
+  </div>
+  <div class="card">
+    <h2>Contatti</h2>
+    <p>Una domanda o un problema? Scrivi a <a href="mailto:gyredue@icloud.com">gyredue@icloud.com</a>.</p>
+    <p><a href="privacy.html">Privacy di Gyre Due</a></p>
+  </div>
+</main>
+<script>
+  document.querySelectorAll('.pill').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.pill').forEach(function (x) { x.classList.toggle('on', x === b); });
+      document.querySelectorAll('.gruppo').forEach(function (g) { g.hidden = g.id !== b.dataset.g; });
+    });
+  });
+</script>
+</body>
+</html>
