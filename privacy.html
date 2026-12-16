@@ -22,32 +22,43 @@
 <body>
 <main>
   <h1>Privacy di Gyre Due</h1>
-  <p class="data">Ultimo aggiornamento: 13 dicembre 2026</p>
+  <p class="data">Per iPhone e per Android · Ultimo aggiornamento: 16 dicembre 2026</p>
 
   <div class="card">
     <h2>In breve</h2>
-    <p>Gyre Due non raccoglie dati. Non ha un server, non ha account, non usa pubblicità né strumenti di analisi. Le tue spese restano sul tuo iPhone e, se lo scegli tu, nel tuo iCloud.</p>
+    <p>Gyre Due non raccoglie dati. Non ha un server, non ha account, non usa pubblicità né strumenti di analisi. Le tue spese restano sul tuo telefono. Su iPhone, se lo scegli tu, possono andare anche nel tuo iCloud; su Android, se lo scegli tu, in un file di backup che salvi dove vuoi.</p>
   </div>
 
   <div class="card">
     <h2>Dove restano i tuoi dati</h2>
     <ul>
-      <li>Spese, profilo, budget, dati dell'auto, carte e conti sono salvati solo sul tuo iPhone, in file protetti: con l'iPhone bloccato non si leggono.</li>
-      <li>Il blocco con codice e Face ID funziona solo sul telefono. Il codice non viene mai salvato in chiaro e Face ID è gestito da iOS: l'app non vede il tuo volto.</li>
-      <li>I widget e le notifiche usano gli stessi dati, solo sul telefono. Con il blocco attivo non mostrano gli importi.</li>
+      <li>Spese, profilo, budget, dati dell'auto, carte e conti sono salvati solo sul tuo telefono, in file dell'app non accessibili alle altre app.</li>
+      <li><b>iPhone</b>: i file sono protetti dal sistema e con l'iPhone bloccato non si leggono.</li>
+      <li><b>Android</b>: l'app non usa il backup automatico di Android: i dati non vanno nel tuo account Google e non passano da un telefono all'altro da soli. Per cambiare telefono usi il backup che crei tu dalle Impostazioni.</li>
+      <li>Le notifiche usano gli stessi dati, solo sul telefono. Con il blocco attivo non mostrano gli importi né il metodo di pagamento. Su iPhone lo stesso vale per i widget.</li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>Backup su iCloud (facoltativo)</h2>
-    <p>È spento finché non lo accendi tu. I file finiscono nel tuo iCloud Drive, nella cartella «Gyre Due», e sono cifrati con una chiave conservata nel Portachiavi di iCloud: si possono leggere solo con i tuoi dispositivi Apple. Lo sviluppatore non ha accesso al tuo iCloud.</p>
+    <h2>Blocco con codice</h2>
+    <p>Il blocco funziona solo sul telefono. Il codice non viene mai salvato in chiaro. Per sbloccare puoi usare, se lo attivi, Face ID (iPhone) oppure impronta o volto di Android: li gestisce il sistema e l'app non vede né il tuo volto né la tua impronta. Il codice di recupero lo vedi una sola volta, al momento di crearlo, e l'app non può mostrartelo di nuovo.</p>
+  </div>
+
+  <div class="card">
+    <h2>Backup (facoltativo)</h2>
+    <ul>
+      <li><b>iPhone, iCloud</b>: è spento finché non lo accendi tu. I file finiscono nel tuo iCloud Drive, nella cartella «Gyre Due», e sono cifrati con una chiave conservata nel Portachiavi di iCloud: si possono leggere solo con i tuoi dispositivi Apple. Lo sviluppatore non ha accesso al tuo iCloud.</li>
+      <li><b>Android, file di backup</b>: lo crei tu dalle Impostazioni e lo salvi dove vuoi (per esempio nel tuo Drive). Il file lo gestisci tu: chi lo trova può leggerne il contenuto, quindi conservalo in un posto sicuro. Lo sviluppatore non lo riceve mai.</li>
+      <li>L'esportazione in tabella (CSV) funziona allo stesso modo: il file lo salvi e lo condividi solo tu.</li>
+    </ul>
   </div>
 
   <div class="card">
     <h2>Quando l'app usa Internet</h2>
     <ul>
-      <li><b>Ricerca del logo</b>: il nome che scrivi viene inviato all'App Store, a Google, a DuckDuckGo e al sito del servizio per trovare un'icona. Non viene inviato nient'altro.</li>
+      <li><b>Ricerca del logo</b>: il nome che scrivi viene inviato al servizio di ricerca di Apple (App Store), a Google, a DuckDuckGo e al sito del servizio per trovare un'icona. Non viene inviato nient'altro.</li>
       <li><b>Alternative più economiche</b>: una volta al giorno l'app scarica un elenco pubblico da GitHub Pages. Non invia niente di tuo.</li>
+      <li><b>Link che apri tu</b> (per esempio la pagina per disdire un abbonamento o il sito di un'alternativa): si aprono nel browser o in Google Play / App Store, e da quel momento valgono le regole di quel sito.</li>
     </ul>
     <p>Per tutto il resto l'app funziona senza Internet.</p>
   </div>
@@ -61,15 +72,16 @@
     <h2>Permessi che l'app può chiedere</h2>
     <ul>
       <li><b>Notifiche</b>: per ricordarti rinnovi e scadenze.</li>
-      <li><b>Face ID</b>: per sbloccare l'app, se lo attivi.</li>
-      <li><b>Fotocamera e foto</b>: solo quando scegli tu un'immagine (logo, screenshot, libretto dell'auto).</li>
+      <li><b>Face ID (iPhone) o biometria (Android)</b>: per sbloccare l'app, se lo attivi.</li>
+      <li><b>Fotocamera e foto</b>: solo quando scegli tu un'immagine (logo, screenshot, libretto dell'auto). Su Android le immagini si scelgono dal selettore del sistema e l'app non ha accesso alla tua galleria.</li>
+      <li><b>Android</b>: <b>Internet</b> per le funzioni descritte sopra, <b>sveglia precisa</b> perché gli avvisi arrivino all'ora giusta e <b>avvio del telefono</b> per rimettere gli avvisi dopo un riavvio.</li>
     </ul>
-    <p>Puoi cambiarli in qualsiasi momento nelle Impostazioni dell'iPhone.</p>
+    <p>Puoi cambiare i permessi in qualsiasi momento nelle Impostazioni del telefono.</p>
   </div>
 
   <div class="card">
     <h2>Cancellare i dati</h2>
-    <p>In Impostazioni → «Azzera tutto» cancelli tutto dal telefono; nel Profilo, «Cancella i backup su iCloud» toglie le copie da iCloud. Anche eliminando l'app i dati sul telefono vengono cancellati.</p>
+    <p>In Impostazioni → «Azzera tutto» cancelli tutto dal telefono. Su iPhone, nel Profilo, «Cancella i backup su iCloud» toglie le copie da iCloud; su Android i file di backup che hai salvato li cancelli tu dove li hai messi. Anche eliminando l'app i dati sul telefono vengono cancellati.</p>
   </div>
 
   <div class="card">
