@@ -1,6 +1,6 @@
 {
-  "versione": 2,
-  "aggiornato": "2026-12-08",
+  "versione": 3,
+  "aggiornato": "2026-12-16",
   "nota": "Prezzi indicativi: verifica prima di cambiare.",
   "servizi": [
     {
@@ -677,6 +677,49 @@
         ],
         "sito": "https://www.amazon.it/prime",
         "app": "https://apps.apple.com/it/app/id545519333"
+      }
+    },
+    {
+      "chiave": "google ai",
+      "alias": [
+        "google one ai",
+        "gemini advanced",
+        "gemini pro"
+      ],
+      "tuo": [
+        "Gemini con il modello Pro e limiti di uso più alti",
+        "5 TB di spazio per Foto, Gmail e Drive",
+        "Condivisione con la famiglia"
+      ],
+      "gratis": {
+        "nome": "Gemini gratuito",
+        "descrizione": "Gemini e 15 GB con l’account Google",
+        "pro": [
+          "Gratis con l’account Google",
+          "Va bene per l’uso di tutti i giorni"
+        ],
+        "contro": [
+          "Limiti di uso più bassi, niente modello Pro",
+          "Solo 15 GB tra Gmail, Drive e Foto"
+        ],
+        "sito": "https://gemini.google.com",
+        "app": "https://apps.apple.com/it/app/id6477489729"
+      },
+      "menoCaro": {
+        "nome": "Google AI Plus",
+        "descrizione": "Il piano sotto a Google AI Pro",
+        "allAnno": 79.99,
+        "prezzo": "circa 7,99 € al mese",
+        "pro": [
+          "Più uso di Gemini del piano gratuito",
+          "Più spazio di archiviazione del piano gratuito"
+        ],
+        "contro": [
+          "Niente modello Pro, limiti più bassi",
+          "Meno spazio di Google AI Pro"
+        ],
+        "guida": "https://support.google.com/googleone/answer/6374282?hl=it",
+        "app": "https://apps.apple.com/it/app/id1451784328"
       }
     },
     {
