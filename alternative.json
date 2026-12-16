@@ -1,5 +1,5 @@
 {
-  "versione": 3,
+  "versione": 5,
   "aggiornato": "2026-12-16",
   "nota": "Prezzi indicativi: verifica prima di cambiare.",
   "servizi": [
@@ -22,7 +22,8 @@
           "Interfaccia più essenziale"
         ],
         "sito": "https://www.pdfgear.com",
-        "app": "https://apps.apple.com/it/app/id6465897558"
+        "app": "https://apps.apple.com/it/app/id6465897558",
+        "android": "https://play.google.com/store/search?q=PDFgear&c=apps"
       }
     },
     {
@@ -43,7 +44,8 @@
           "Meno avvisi lungo la strada"
         ],
         "sito": "https://organicmaps.app",
-        "app": "https://apps.apple.com/it/app/id1567437057"
+        "app": "https://apps.apple.com/it/app/id1567437057",
+        "android": "https://play.google.com/store/search?q=Organic%20Maps&c=apps"
       }
     },
     {
@@ -63,7 +65,8 @@
           "Meno dettagli su uscite e carrozze",
           "Niente sveglia di arrivo"
         ],
-        "app": "https://apps.apple.com/it/app/id585027354"
+        "app": "https://apps.apple.com/it/app/id585027354",
+        "android": "https://play.google.com/store/search?q=Google%20Maps&c=apps"
       }
     },
     {
@@ -82,7 +85,8 @@
         "contro": [
           "Poche statistiche e serie di giorni",
           "Niente grafici sulle abitudini"
-        ]
+        ],
+        "soloIos": true
       }
     },
     {
@@ -101,7 +105,8 @@
         "contro": [
           "Niente bottiglia che registra da sola",
           "Va inserito a mano"
-        ]
+        ],
+        "soloIos": true
       }
     },
     {
@@ -142,7 +147,8 @@
           "Meno prodotti italiani"
         ],
         "sito": "https://cronometer.com",
-        "app": "https://apps.apple.com/it/app/id1145935738"
+        "app": "https://apps.apple.com/it/app/id1145935738",
+        "android": "https://play.google.com/store/search?q=Cronometer&c=apps"
       }
     },
     {
@@ -166,7 +172,8 @@
           "Funzioni familiari a pagamento"
         ],
         "sito": "https://bitwarden.com",
-        "app": "https://apps.apple.com/it/app/id1137397744"
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
       },
       "menoCaro": {
         "nome": "Bitwarden Premium",
@@ -182,7 +189,8 @@
           "Meno strumenti di sicurezza extra"
         ],
         "sito": "https://bitwarden.com",
-        "app": "https://apps.apple.com/it/app/id1137397744"
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
       }
     },
     {
@@ -206,7 +214,8 @@
           "Velocità più bassa"
         ],
         "sito": "https://protonvpn.com",
-        "app": "https://apps.apple.com/it/app/id1437005085"
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
       }
     },
     {
@@ -225,7 +234,8 @@
         "contro": [
           "Niente Smart Speed e Voice Boost",
           "Meno controlli sulla riproduzione"
-        ]
+        ],
+        "soloIos": true
       }
     },
     {
@@ -244,7 +254,8 @@
         "contro": [
           "Meno analisi e consigli",
           "Serve l’Apple Watch di notte"
-        ]
+        ],
+        "soloIos": true
       }
     },
     {
@@ -263,7 +274,8 @@
         "contro": [
           "Meno controlli manuali",
           "Poche opzioni di modifica nell’app"
-        ]
+        ],
+        "soloIos": true
       }
     },
     {
@@ -284,7 +296,8 @@
           "Meno amici con cui confrontarsi"
         ],
         "sito": "https://connect.garmin.com",
-        "app": "https://apps.apple.com/it/app/id583446403"
+        "app": "https://apps.apple.com/it/app/id583446403",
+        "android": "https://play.google.com/store/search?q=Garmin%20Connect&c=apps"
       }
     },
     {
@@ -324,7 +337,8 @@
           "Uso meno intuitivo"
         ],
         "sito": "https://osmand.net",
-        "app": "https://apps.apple.com/it/app/id934850257"
+        "app": "https://apps.apple.com/it/app/id934850257",
+        "android": "https://play.google.com/store/search?q=OsmAnd&c=apps"
       }
     },
     {
@@ -345,7 +359,8 @@
           "Meno itinerari della community"
         ],
         "sito": "https://mapy.com",
-        "app": "https://apps.apple.com/it/app/id411411020"
+        "app": "https://apps.apple.com/it/app/id411411020",
+        "android": "https://play.google.com/store/search?q=Mapy.com&c=apps"
       }
     },
     {
@@ -364,7 +379,8 @@
           "Solo 5 GB, bastano poche foto",
           "Spesso non basta per il backup"
         ],
-        "guida": "https://support.apple.com/it-it/108318"
+        "guida": "https://support.apple.com/it-it/108318",
+        "soloIos": true
       },
       "menoCaro": {
         "nome": "iCloud+ 50 GB",
@@ -379,7 +395,8 @@
           "Solo 50 GB invece di 200",
           "Può non bastare con molte foto"
         ],
-        "guida": "https://support.apple.com/it-it/108318"
+        "guida": "https://support.apple.com/it-it/108318",
+        "soloIos": true
       }
     },
     {
@@ -403,7 +420,8 @@
           "Funzioni avanzate escluse"
         ],
         "sito": "https://claude.ai",
-        "app": "https://apps.apple.com/it/app/id6473753684"
+        "app": "https://apps.apple.com/it/app/id6473753684",
+        "android": "https://play.google.com/store/search?q=Claude&c=apps"
       },
       "menoCaro": {
         "nome": "Claude Pro",
@@ -419,7 +437,8 @@
           "Meno margine nelle sessioni lunghe"
         ],
         "sito": "https://claude.ai",
-        "app": "https://apps.apple.com/it/app/id6473753684"
+        "app": "https://apps.apple.com/it/app/id6473753684",
+        "android": "https://play.google.com/store/search?q=Claude&c=apps"
       }
     },
     {
@@ -440,7 +459,8 @@
           "Funzioni avanzate escluse"
         ],
         "sito": "https://gemini.google.com",
-        "app": "https://apps.apple.com/it/app/id6477489729"
+        "app": "https://apps.apple.com/it/app/id6477489729",
+        "android": "https://play.google.com/store/search?q=Google%20Gemini&c=apps"
       }
     },
     {
@@ -459,7 +479,8 @@
         "contro": [
           "Può creare copie in conflitto",
           "Niente cronologia delle versioni"
-        ]
+        ],
+        "soloIos": true
       },
       "menoCaro": {
         "nome": "Solo Obsidian Sync",
@@ -493,7 +514,8 @@
           "Senza report e consigli avanzati",
           "Niente analisi con l’AI"
         ],
-        "sito": "https://connect.garmin.com"
+        "sito": "https://connect.garmin.com",
+        "android": "https://play.google.com/store/search?q=Garmin%20Connect&c=apps"
       }
     },
     {
@@ -514,7 +536,8 @@
           "Poche serie in esclusiva"
         ],
         "sito": "https://www.raiplay.it",
-        "app": "https://apps.apple.com/it/app/id501323740"
+        "app": "https://apps.apple.com/it/app/id501323740",
+        "android": "https://play.google.com/store/search?q=RaiPlay&c=apps"
       },
       "menoCaro": {
         "nome": "Netflix con pubblicità",
@@ -530,7 +553,8 @@
           "Niente download offline"
         ],
         "sito": "https://www.netflix.com/it/",
-        "app": "https://apps.apple.com/it/app/id363590051"
+        "app": "https://apps.apple.com/it/app/id363590051",
+        "android": "https://play.google.com/store/search?q=Netflix&c=apps"
       }
     },
     {
@@ -554,7 +578,8 @@
           "Pubblicità frequente"
         ],
         "sito": "https://pluto.tv/it",
-        "app": "https://apps.apple.com/it/app/id751712884"
+        "app": "https://apps.apple.com/it/app/id751712884",
+        "android": "https://play.google.com/store/search?q=Pluto%20TV&c=apps"
       },
       "menoCaro": {
         "nome": "Disney+ con pubblicità",
@@ -570,7 +595,8 @@
           "Niente download offline"
         ],
         "sito": "https://www.disneyplus.com/it-it",
-        "app": "https://apps.apple.com/it/app/id1446075923"
+        "app": "https://apps.apple.com/it/app/id1446075923",
+        "android": "https://play.google.com/store/search?q=Disney%2B&c=apps"
       }
     },
     {
@@ -591,7 +617,8 @@
           "Niente ascolto offline"
         ],
         "sito": "https://www.spotify.com/it/",
-        "app": "https://apps.apple.com/it/app/id324684580"
+        "app": "https://apps.apple.com/it/app/id324684580",
+        "android": "https://play.google.com/store/search?q=Spotify&c=apps"
       }
     },
     {
@@ -613,7 +640,8 @@
           "Devi rifare le playlist"
         ],
         "sito": "https://www.spotify.com/it/",
-        "app": "https://apps.apple.com/it/app/id324684580"
+        "app": "https://apps.apple.com/it/app/id324684580",
+        "android": "https://play.google.com/store/search?q=Spotify&c=apps"
       }
     },
     {
@@ -634,7 +662,8 @@
           "Niente riproduzione a schermo spento"
         ],
         "sito": "https://www.youtube.com",
-        "app": "https://apps.apple.com/it/app/id544007664"
+        "app": "https://apps.apple.com/it/app/id544007664",
+        "android": "https://play.google.com/store/search?q=YouTube&c=apps"
       },
       "menoCaro": {
         "nome": "YouTube Premium Lite",
@@ -650,7 +679,8 @@
           "Pubblicità sui video musicali"
         ],
         "sito": "https://www.youtube.com/premium",
-        "app": "https://apps.apple.com/it/app/id544007664"
+        "app": "https://apps.apple.com/it/app/id544007664",
+        "android": "https://play.google.com/store/search?q=YouTube&c=apps"
       }
     },
     {
@@ -676,7 +706,8 @@
           "Conviene solo se lo tieni tutto l’anno"
         ],
         "sito": "https://www.amazon.it/prime",
-        "app": "https://apps.apple.com/it/app/id545519333"
+        "app": "https://apps.apple.com/it/app/id545519333",
+        "android": "https://play.google.com/store/search?q=Amazon%20Prime%20Video&c=apps"
       }
     },
     {
@@ -703,7 +734,8 @@
           "Solo 15 GB tra Gmail, Drive e Foto"
         ],
         "sito": "https://gemini.google.com",
-        "app": "https://apps.apple.com/it/app/id6477489729"
+        "app": "https://apps.apple.com/it/app/id6477489729",
+        "android": "https://play.google.com/store/search?q=Google%20Gemini&c=apps"
       },
       "menoCaro": {
         "nome": "Google AI Plus",
@@ -719,7 +751,8 @@
           "Meno spazio di Google AI Pro"
         ],
         "guida": "https://support.google.com/googleone/answer/6374282?hl=it",
-        "app": "https://apps.apple.com/it/app/id1451784328"
+        "app": "https://apps.apple.com/it/app/id1451784328",
+        "android": "https://play.google.com/store/search?q=Google%20Gemini&c=apps"
       }
     },
     {
@@ -753,7 +786,8 @@
           "Paghi tutto in una volta"
         ],
         "guida": "https://support.google.com/googleone/answer/6374282?hl=it",
-        "app": "https://apps.apple.com/it/app/id1451784328"
+        "app": "https://apps.apple.com/it/app/id1451784328",
+        "android": "https://play.google.com/store/search?q=Google%20One&c=apps"
       }
     },
     {
@@ -774,7 +808,8 @@
           "Catalogo diverso"
         ],
         "sito": "https://www.raiplay.it",
-        "app": "https://apps.apple.com/it/app/id501323740"
+        "app": "https://apps.apple.com/it/app/id501323740",
+        "android": "https://play.google.com/store/search?q=RaiPlay&c=apps"
       }
     },
     {
@@ -795,7 +830,8 @@
           "Vite limitate quando sbagli"
         ],
         "sito": "https://www.duolingo.com",
-        "app": "https://apps.apple.com/it/app/id570060128"
+        "app": "https://apps.apple.com/it/app/id570060128",
+        "android": "https://play.google.com/store/search?q=Duolingo&c=apps"
       }
     },
     {
@@ -819,7 +855,8 @@
           "Funzioni avanzate limitate"
         ],
         "sito": "https://chatgpt.com",
-        "app": "https://apps.apple.com/it/app/id6448311069"
+        "app": "https://apps.apple.com/it/app/id6448311069",
+        "android": "https://play.google.com/store/search?q=ChatGPT&c=apps"
       },
       "menoCaro": {
         "nome": "ChatGPT Go",
@@ -835,7 +872,8 @@
           "Limiti più bassi"
         ],
         "sito": "https://chatgpt.com",
-        "app": "https://apps.apple.com/it/app/id6448311069"
+        "app": "https://apps.apple.com/it/app/id6448311069",
+        "android": "https://play.google.com/store/search?q=ChatGPT&c=apps"
       }
     },
     {
@@ -860,7 +898,8 @@
           "Solo 5 GB su OneDrive"
         ],
         "sito": "https://www.office.com",
-        "app": "https://apps.apple.com/it/app/id541164041"
+        "app": "https://apps.apple.com/it/app/id541164041",
+        "android": "https://play.google.com/store/search?q=Microsoft%20365%20Copilot&c=apps"
       }
     },
     {
@@ -881,7 +920,8 @@
           "Niente librerie condivise"
         ],
         "sito": "https://www.figma.com/pricing/",
-        "app": "https://apps.apple.com/it/app/id1152747299"
+        "app": "https://apps.apple.com/it/app/id1152747299",
+        "android": "https://play.google.com/store/search?q=Figma&c=apps"
       }
     },
     {
@@ -905,7 +945,2497 @@
           "Alcuni titoli hanno la coda"
         ],
         "sito": "https://www.medialibrary.it",
-        "app": "https://apps.apple.com/it/app/id1516845341"
+        "app": "https://apps.apple.com/it/app/id1516845341",
+        "android": "https://play.google.com/store/search?q=MLOL&c=apps"
+      }
+    },
+    {
+      "chiave": "amazon music",
+      "tuo": [
+        "Catalogo completo senza pubblicità",
+        "Qualità audio più alta"
+      ],
+      "gratis": {
+        "nome": "Amazon Music gratuito",
+        "descrizione": "Musica con pubblicità",
+        "pro": [
+          "Gratis con l’account Amazon",
+          "Playlist e radio per umore"
+        ],
+        "contro": [
+          "Pubblicità tra un brano e l’altro",
+          "Meno controllo sui brani"
+        ],
+        "sito": "https://music.amazon.it",
+        "android": "https://play.google.com/store/search?q=Amazon%20Music&c=apps"
+      }
+    },
+    {
+      "chiave": "youtube music",
+      "tuo": [
+        "Musica senza pubblicità",
+        "Ascolto a schermo spento"
+      ],
+      "gratis": {
+        "nome": "YouTube Music gratuito",
+        "descrizione": "Musica con pubblicità",
+        "pro": [
+          "Gratis con l’account Google",
+          "Enorme catalogo di video e remix"
+        ],
+        "contro": [
+          "Pubblicità tra un brano e l’altro",
+          "Niente ascolto a schermo spento"
+        ],
+        "sito": "https://music.youtube.com",
+        "android": "https://play.google.com/store/search?q=YouTube%20Music&c=apps"
+      }
+    },
+    {
+      "chiave": "deezer",
+      "tuo": [
+        "Musica senza pubblicità",
+        "Brani scaricabili offline"
+      ],
+      "gratis": {
+        "nome": "Deezer gratuito",
+        "descrizione": "Musica con pubblicità",
+        "pro": [
+          "Gratis, con playlist e radio",
+          "Scoperta di nuova musica"
+        ],
+        "contro": [
+          "Pubblicità tra un brano e l’altro",
+          "Niente ascolto offline"
+        ],
+        "sito": "https://www.deezer.com",
+        "android": "https://play.google.com/store/search?q=Deezer&c=apps"
+      }
+    },
+    {
+      "chiave": "tidal",
+      "tuo": [
+        "Qualità audio molto alta",
+        "Musica senza pubblicità"
+      ],
+      "gratis": {
+        "nome": "YouTube Music gratuito",
+        "descrizione": "Musica con pubblicità",
+        "pro": [
+          "Gratis con l’account Google",
+          "Enorme catalogo di video e remix"
+        ],
+        "contro": [
+          "Pubblicità tra un brano e l’altro",
+          "Qualità audio più bassa"
+        ],
+        "sito": "https://music.youtube.com",
+        "android": "https://play.google.com/store/search?q=YouTube%20Music&c=apps"
+      }
+    },
+    {
+      "chiave": "audible",
+      "tuo": [
+        "Audiolibri moderni e bestseller",
+        "Un titolo al mese incluso"
+      ],
+      "gratis": {
+        "nome": "LibriVox",
+        "descrizione": "Audiolibri gratuiti letti da volontari",
+        "pro": [
+          "Gratis e senza account",
+          "Migliaia di audiolibri"
+        ],
+        "contro": [
+          "Solo opere di pubblico dominio",
+          "Pochi titoli in italiano"
+        ],
+        "sito": "https://librivox.org",
+        "android": "https://play.google.com/store/search?q=LibriVox&c=apps"
+      }
+    },
+    {
+      "chiave": "storytel",
+      "tuo": [
+        "Audiolibri e ebook illimitati",
+        "Molti titoli in italiano"
+      ],
+      "gratis": {
+        "nome": "MLOL",
+        "descrizione": "Ebook in prestito dalla tua biblioteca",
+        "pro": [
+          "Gratis con la tessera della biblioteca",
+          "Anche giornali e riviste"
+        ],
+        "contro": [
+          "Prestiti limitati e a tempo",
+          "Alcuni titoli hanno la coda"
+        ],
+        "sito": "https://www.medialibrary.it",
+        "app": "https://apps.apple.com/it/app/id1516845341",
+        "android": "https://play.google.com/store/search?q=MLOL&c=apps"
+      }
+    },
+    {
+      "chiave": "everand",
+      "alias": [
+        "scribd"
+      ],
+      "tuo": [
+        "Libri e audiolibri in un solo piano",
+        "Catalogo molto ampio"
+      ],
+      "gratis": {
+        "nome": "MLOL",
+        "descrizione": "Ebook in prestito dalla tua biblioteca",
+        "pro": [
+          "Gratis con la tessera della biblioteca",
+          "Anche giornali e riviste"
+        ],
+        "contro": [
+          "Prestiti limitati e a tempo",
+          "Alcuni titoli hanno la coda"
+        ],
+        "sito": "https://www.medialibrary.it",
+        "app": "https://apps.apple.com/it/app/id1516845341",
+        "android": "https://play.google.com/store/search?q=MLOL&c=apps"
+      }
+    },
+    {
+      "chiave": "kobo",
+      "tuo": [
+        "Catalogo ebook in abbonamento",
+        "Libri e audiolibri insieme"
+      ],
+      "gratis": {
+        "nome": "MLOL",
+        "descrizione": "Ebook in prestito dalla tua biblioteca",
+        "pro": [
+          "Gratis con la tessera della biblioteca",
+          "Anche giornali e riviste"
+        ],
+        "contro": [
+          "Prestiti limitati e a tempo",
+          "Alcuni titoli hanno la coda"
+        ],
+        "sito": "https://www.medialibrary.it",
+        "app": "https://apps.apple.com/it/app/id1516845341",
+        "android": "https://play.google.com/store/search?q=MLOL&c=apps"
+      }
+    },
+    {
+      "chiave": "dropbox",
+      "tuo": [
+        "Sincronizzazione molto affidabile",
+        "Più spazio a pagamento"
+      ],
+      "gratis": {
+        "nome": "Google Drive",
+        "descrizione": "Spazio online gratuito",
+        "pro": [
+          "15 GB gratis con l’account Google",
+          "Documenti e Fogli già integrati"
+        ],
+        "contro": [
+          "Spazio diviso con Gmail e Foto",
+          "Meno comodo per le cartelle del PC"
+        ],
+        "sito": "https://drive.google.com",
+        "android": "https://play.google.com/store/search?q=Google%20Drive&c=apps"
+      }
+    },
+    {
+      "chiave": "onedrive",
+      "tuo": [
+        "Integrato con Windows e Office",
+        "Più spazio a pagamento"
+      ],
+      "gratis": {
+        "nome": "Google Drive",
+        "descrizione": "Spazio online gratuito",
+        "pro": [
+          "15 GB gratis con l’account Google",
+          "Documenti e Fogli già integrati"
+        ],
+        "contro": [
+          "Spazio diviso con Gmail e Foto",
+          "Meno comodo per le cartelle del PC"
+        ],
+        "sito": "https://drive.google.com",
+        "android": "https://play.google.com/store/search?q=Google%20Drive&c=apps"
+      }
+    },
+    {
+      "chiave": "notion",
+      "tuo": [
+        "Note, database e progetti insieme",
+        "Più spazio per file e cronologia"
+      ],
+      "gratis": {
+        "nome": "Notion gratuito",
+        "descrizione": "Piano gratuito di Notion",
+        "pro": [
+          "Gratis per uso personale",
+          "Note, database e attività insieme"
+        ],
+        "contro": [
+          "Limiti sui file caricati",
+          "Meno strumenti per i team"
+        ],
+        "sito": "https://www.notion.com",
+        "android": "https://play.google.com/store/search?q=Notion&c=apps"
+      }
+    },
+    {
+      "chiave": "evernote",
+      "tuo": [
+        "Note con ricerca avanzata",
+        "Più spazio e dispositivi"
+      ],
+      "gratis": {
+        "nome": "Joplin",
+        "descrizione": "Note gratuite e open source",
+        "pro": [
+          "Gratis e a codice aperto",
+          "Note in Markdown che si sincronizzano"
+        ],
+        "contro": [
+          "Interfaccia meno curata",
+          "Sincronizzazione da configurare"
+        ],
+        "sito": "https://joplinapp.org",
+        "android": "https://play.google.com/store/search?q=Joplin&c=apps"
+      }
+    },
+    {
+      "chiave": "todoist",
+      "tuo": [
+        "Progetti e promemoria senza limiti",
+        "Viste e filtri avanzati"
+      ],
+      "gratis": {
+        "nome": "Todoist gratuito",
+        "descrizione": "Piano gratuito di Todoist",
+        "pro": [
+          "Attività e progetti base gratis",
+          "Sincronizza telefono e computer"
+        ],
+        "contro": [
+          "Limite di progetti attivi",
+          "Meno funzioni del piano Pro"
+        ],
+        "sito": "https://todoist.com",
+        "android": "https://play.google.com/store/search?q=Todoist&c=apps"
+      }
+    },
+    {
+      "chiave": "trello",
+      "tuo": [
+        "Più automazioni e viste",
+        "Spazio per file più grande"
+      ],
+      "gratis": {
+        "nome": "Trello gratuito",
+        "descrizione": "Piano gratuito di Trello",
+        "pro": [
+          "Bacheche e schede gratis",
+          "Semplice da usare"
+        ],
+        "contro": [
+          "Automazioni limitate",
+          "Meno viste (calendario, tabella)"
+        ],
+        "sito": "https://trello.com",
+        "android": "https://play.google.com/store/search?q=Trello&c=apps"
+      }
+    },
+    {
+      "chiave": "canva",
+      "tuo": [
+        "Tutti i modelli ed elementi Pro",
+        "Ridimensionamento automatico"
+      ],
+      "gratis": {
+        "nome": "Canva gratuito",
+        "descrizione": "Piano gratuito di Canva",
+        "pro": [
+          "Modelli e strumenti base gratis",
+          "Facile anche da telefono"
+        ],
+        "contro": [
+          "Alcuni modelli solo Pro",
+          "Ridimensionamento automatico solo Pro"
+        ],
+        "sito": "https://www.canva.com",
+        "android": "https://play.google.com/store/search?q=Canva&c=apps"
+      }
+    },
+    {
+      "chiave": "wetransfer",
+      "tuo": [
+        "Invio di file molto grandi",
+        "Link che durano più a lungo"
+      ],
+      "gratis": {
+        "nome": "WeTransfer gratuito",
+        "descrizione": "Invio file gratuito",
+        "pro": [
+          "Invio gratis senza account",
+          "Link semplice da condividere"
+        ],
+        "contro": [
+          "Limite alla dimensione dei file",
+          "File disponibili solo pochi giorni"
+        ],
+        "sito": "https://wetransfer.com",
+        "android": "https://play.google.com/store/search?q=WeTransfer&c=apps"
+      }
+    },
+    {
+      "chiave": "zoom",
+      "tuo": [
+        "Riunioni lunghe con tanti partecipanti",
+        "Registrazioni e webinar"
+      ],
+      "gratis": {
+        "nome": "Jitsi Meet",
+        "descrizione": "Videochiamate gratuite e open source",
+        "pro": [
+          "Gratis, senza account",
+          "Funziona dal browser"
+        ],
+        "contro": [
+          "Qualità variabile con molti partecipanti",
+          "Meno funzioni per i webinar"
+        ],
+        "sito": "https://meet.jit.si",
+        "android": "https://play.google.com/store/search?q=Jitsi%20Meet&c=apps"
+      }
+    },
+    {
+      "chiave": "1password",
+      "tuo": [
+        "Interfaccia curata",
+        "Archivio sicuro per password e documenti"
+      ],
+      "gratis": {
+        "nome": "Bitwarden",
+        "descrizione": "Gestore di password open source",
+        "pro": [
+          "Gratis, con sincronizzazione illimitata",
+          "Codice aperto e verificabile"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Funzioni familiari a pagamento"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
+      },
+      "menoCaro": {
+        "nome": "Bitwarden Premium",
+        "descrizione": "Stesso tipo di servizio, molto più economico",
+        "allAnno": 10,
+        "prezzo": "circa 10 € all’anno",
+        "pro": [
+          "Sincronizzazione illimitata",
+          "Autenticatore e controllo delle password"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Meno strumenti di sicurezza extra"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
+      }
+    },
+    {
+      "chiave": "lastpass",
+      "tuo": [
+        "Compilazione automatica nel browser",
+        "Condivisione delle password"
+      ],
+      "gratis": {
+        "nome": "Bitwarden",
+        "descrizione": "Gestore di password open source",
+        "pro": [
+          "Gratis, con sincronizzazione illimitata",
+          "Codice aperto e verificabile"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Funzioni familiari a pagamento"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
+      },
+      "menoCaro": {
+        "nome": "Bitwarden Premium",
+        "descrizione": "Stesso tipo di servizio, molto più economico",
+        "allAnno": 10,
+        "prezzo": "circa 10 € all’anno",
+        "pro": [
+          "Sincronizzazione illimitata",
+          "Autenticatore e controllo delle password"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Meno strumenti di sicurezza extra"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
+      }
+    },
+    {
+      "chiave": "dashlane",
+      "tuo": [
+        "Controllo delle password compromesse",
+        "Compilazione automatica rifinita"
+      ],
+      "gratis": {
+        "nome": "Bitwarden",
+        "descrizione": "Gestore di password open source",
+        "pro": [
+          "Gratis, con sincronizzazione illimitata",
+          "Codice aperto e verificabile"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Funzioni familiari a pagamento"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
+      },
+      "menoCaro": {
+        "nome": "Bitwarden Premium",
+        "descrizione": "Stesso tipo di servizio, molto più economico",
+        "allAnno": 10,
+        "prezzo": "circa 10 € all’anno",
+        "pro": [
+          "Sincronizzazione illimitata",
+          "Autenticatore e controllo delle password"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Meno strumenti di sicurezza extra"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
+      }
+    },
+    {
+      "chiave": "expressvpn",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "surfshark",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "cyberghost",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "norton",
+      "tuo": [
+        "Antivirus e protezione dalle truffe",
+        "Strumenti extra di privacy"
+      ],
+      "gratis": {
+        "nome": "Protezione integrata del sistema",
+        "descrizione": "Già inclusa nel telefono e nel computer",
+        "pro": [
+          "Già inclusa, senza costi in più",
+          "Si aggiorna insieme al sistema"
+        ],
+        "contro": [
+          "Niente VPN o gestore password inclusi",
+          "Meno strumenti per la privacy"
+        ]
+      }
+    },
+    {
+      "chiave": "mcafee",
+      "tuo": [
+        "Antivirus e protezione dalle truffe",
+        "Strumenti extra di privacy"
+      ],
+      "gratis": {
+        "nome": "Protezione integrata del sistema",
+        "descrizione": "Già inclusa nel telefono e nel computer",
+        "pro": [
+          "Già inclusa, senza costi in più",
+          "Si aggiorna insieme al sistema"
+        ],
+        "contro": [
+          "Niente VPN o gestore password inclusi",
+          "Meno strumenti per la privacy"
+        ]
+      }
+    },
+    {
+      "chiave": "kaspersky",
+      "tuo": [
+        "Antivirus e protezione dalle truffe",
+        "Strumenti extra di privacy"
+      ],
+      "gratis": {
+        "nome": "Protezione integrata del sistema",
+        "descrizione": "Già inclusa nel telefono e nel computer",
+        "pro": [
+          "Già inclusa, senza costi in più",
+          "Si aggiorna insieme al sistema"
+        ],
+        "contro": [
+          "Niente VPN o gestore password inclusi",
+          "Meno strumenti per la privacy"
+        ]
+      }
+    },
+    {
+      "chiave": "avast",
+      "tuo": [
+        "Antivirus e protezione dalle truffe",
+        "Strumenti extra di privacy"
+      ],
+      "gratis": {
+        "nome": "Protezione integrata del sistema",
+        "descrizione": "Già inclusa nel telefono e nel computer",
+        "pro": [
+          "Già inclusa, senza costi in più",
+          "Si aggiorna insieme al sistema"
+        ],
+        "contro": [
+          "Niente VPN o gestore password inclusi",
+          "Meno strumenti per la privacy"
+        ]
+      }
+    },
+    {
+      "chiave": "bitdefender",
+      "tuo": [
+        "Antivirus e protezione dalle truffe",
+        "Strumenti extra di privacy"
+      ],
+      "gratis": {
+        "nome": "Protezione integrata del sistema",
+        "descrizione": "Già inclusa nel telefono e nel computer",
+        "pro": [
+          "Già inclusa, senza costi in più",
+          "Si aggiorna insieme al sistema"
+        ],
+        "contro": [
+          "Niente VPN o gestore password inclusi",
+          "Meno strumenti per la privacy"
+        ]
+      }
+    },
+    {
+      "chiave": "grammarly",
+      "tuo": [
+        "Suggerimenti di stile e tono",
+        "Controllo dei plagi"
+      ],
+      "gratis": {
+        "nome": "LanguageTool",
+        "descrizione": "Correttore gratuito",
+        "pro": [
+          "Correzione gratis, anche in italiano",
+          "Funziona nel browser"
+        ],
+        "contro": [
+          "Suggerimenti di stile limitati",
+          "Limite di caratteri nel piano gratuito"
+        ],
+        "sito": "https://languagetool.org",
+        "android": "https://play.google.com/store/search?q=LanguageTool&c=apps"
+      }
+    },
+    {
+      "chiave": "deepl",
+      "tuo": [
+        "Traduzione di testi molto lunghi",
+        "Traduzione di documenti"
+      ],
+      "gratis": {
+        "nome": "DeepL gratuito",
+        "descrizione": "Piano gratuito di DeepL",
+        "pro": [
+          "Traduzioni di buona qualità gratis",
+          "Funziona nel browser"
+        ],
+        "contro": [
+          "Limite di testo tradotto",
+          "Documenti lunghi solo a pagamento"
+        ],
+        "sito": "https://www.deepl.com",
+        "android": "https://play.google.com/store/search?q=DeepL&c=apps"
+      }
+    },
+    {
+      "chiave": "github copilot",
+      "tuo": [
+        "Suggerimenti di codice senza limiti",
+        "Modelli più potenti"
+      ],
+      "gratis": {
+        "nome": "Copilot gratuito di GitHub",
+        "descrizione": "Piano gratuito di GitHub Copilot",
+        "pro": [
+          "Suggerimenti di codice gratis",
+          "Funziona in VS Code"
+        ],
+        "contro": [
+          "Meno richieste incluse al mese",
+          "Meno modelli disponibili"
+        ],
+        "sito": "https://github.com/features/copilot"
+      }
+    },
+    {
+      "chiave": "perplexity",
+      "tuo": [
+        "Ricerche avanzate senza limiti",
+        "Più modelli disponibili"
+      ],
+      "gratis": {
+        "nome": "Perplexity gratuito",
+        "descrizione": "Piano gratuito di Perplexity",
+        "pro": [
+          "Ricerche con fonti citate",
+          "Gratis per iniziare"
+        ],
+        "contro": [
+          "Limite di ricerche avanzate",
+          "Meno modelli disponibili"
+        ],
+        "sito": "https://www.perplexity.ai",
+        "android": "https://play.google.com/store/search?q=Perplexity&c=apps"
+      }
+    },
+    {
+      "chiave": "copilot pro",
+      "tuo": [
+        "Copilot dentro Word, Excel e Outlook",
+        "Priorità nei momenti di traffico"
+      ],
+      "gratis": {
+        "nome": "Copilot gratuito",
+        "descrizione": "Assistente AI di Microsoft",
+        "pro": [
+          "Gratis nel browser e nelle app",
+          "Risponde anche con immagini"
+        ],
+        "contro": [
+          "Niente Copilot dentro Office",
+          "Meno priorità quando c’è traffico"
+        ],
+        "sito": "https://copilot.microsoft.com",
+        "android": "https://play.google.com/store/search?q=Microsoft%20Copilot&c=apps"
+      }
+    },
+    {
+      "chiave": "photoshop",
+      "tuo": [
+        "Strumenti di ritocco professionali",
+        "Funzioni AI per le immagini"
+      ],
+      "gratis": {
+        "nome": "Photopea",
+        "descrizione": "Editor di immagini nel browser",
+        "pro": [
+          "Gratis, simile a Photoshop",
+          "Apre i file PSD"
+        ],
+        "contro": [
+          "Con pubblicità",
+          "Meno strumenti avanzati"
+        ],
+        "sito": "https://www.photopea.com"
+      }
+    },
+    {
+      "chiave": "lightroom",
+      "tuo": [
+        "Catalogo e ritocco in cloud",
+        "Preset sincronizzati"
+      ],
+      "gratis": {
+        "nome": "Snapseed",
+        "descrizione": "Ritocco foto gratuito di Google",
+        "pro": [
+          "Gratis, con strumenti avanzati",
+          "Ritocchi mirati con un tocco"
+        ],
+        "contro": [
+          "Niente catalogo delle foto",
+          "Poco comodo per tante foto insieme"
+        ],
+        "android": "https://play.google.com/store/search?q=Snapseed&c=apps"
+      }
+    },
+    {
+      "chiave": "premiere",
+      "tuo": [
+        "Montaggio professionale",
+        "Integrato con gli altri programmi Adobe"
+      ],
+      "gratis": {
+        "nome": "DaVinci Resolve",
+        "descrizione": "Montaggio video professionale",
+        "pro": [
+          "Montaggio professionale senza costo",
+          "Correzione del colore avanzata"
+        ],
+        "contro": [
+          "Serve un computer potente",
+          "Più difficile da imparare"
+        ],
+        "sito": "https://www.blackmagicdesign.com/it/products/davinciresolve"
+      }
+    },
+    {
+      "chiave": "final cut",
+      "tuo": [
+        "Montaggio professionale su Mac",
+        "Esportazioni molto veloci"
+      ],
+      "gratis": {
+        "nome": "DaVinci Resolve",
+        "descrizione": "Montaggio video professionale",
+        "pro": [
+          "Montaggio professionale senza costo",
+          "Correzione del colore avanzata"
+        ],
+        "contro": [
+          "Serve un computer potente",
+          "Più difficile da imparare"
+        ],
+        "sito": "https://www.blackmagicdesign.com/it/products/davinciresolve"
+      }
+    },
+    {
+      "chiave": "capcut",
+      "tuo": [
+        "Tutti gli effetti e i modelli",
+        "Esportazione senza limiti"
+      ],
+      "gratis": {
+        "nome": "CapCut gratuito",
+        "descrizione": "Piano gratuito di CapCut",
+        "pro": [
+          "Montaggio video semplice gratis",
+          "Modelli pronti per i social"
+        ],
+        "contro": [
+          "Alcuni effetti solo Pro",
+          "Meno strumenti di un editor professionale"
+        ],
+        "sito": "https://www.capcut.com",
+        "android": "https://play.google.com/store/search?q=CapCut&c=apps"
+      }
+    },
+    {
+      "chiave": "headspace",
+      "tuo": [
+        "Percorsi guidati su misura",
+        "Meditazioni e sonno"
+      ],
+      "gratis": {
+        "nome": "Insight Timer",
+        "descrizione": "Meditazioni guidate gratuite",
+        "pro": [
+          "Migliaia di meditazioni gratis",
+          "Timer e musiche per rilassarsi"
+        ],
+        "contro": [
+          "Meno percorsi strutturati",
+          "Qualità dei contenuti variabile"
+        ],
+        "sito": "https://insighttimer.com",
+        "android": "https://play.google.com/store/search?q=Insight%20Timer&c=apps"
+      }
+    },
+    {
+      "chiave": "calm",
+      "tuo": [
+        "Storie per dormire e musiche",
+        "Percorsi di meditazione"
+      ],
+      "gratis": {
+        "nome": "Insight Timer",
+        "descrizione": "Meditazioni guidate gratuite",
+        "pro": [
+          "Migliaia di meditazioni gratis",
+          "Timer e musiche per rilassarsi"
+        ],
+        "contro": [
+          "Meno percorsi strutturati",
+          "Qualità dei contenuti variabile"
+        ],
+        "sito": "https://insighttimer.com",
+        "android": "https://play.google.com/store/search?q=Insight%20Timer&c=apps"
+      }
+    },
+    {
+      "chiave": "babbel",
+      "tuo": [
+        "Corsi strutturati per livello",
+        "Lezioni di conversazione"
+      ],
+      "gratis": {
+        "nome": "Duolingo gratuito",
+        "descrizione": "Le stesse lezioni senza abbonamento",
+        "pro": [
+          "Gratis, stessi corsi",
+          "Stessa app e stessi progressi"
+        ],
+        "contro": [
+          "Pubblicità dopo le lezioni",
+          "Vite limitate quando sbagli"
+        ],
+        "sito": "https://www.duolingo.com",
+        "app": "https://apps.apple.com/it/app/id570060128",
+        "android": "https://play.google.com/store/search?q=Duolingo&c=apps"
+      }
+    },
+    {
+      "chiave": "busuu",
+      "tuo": [
+        "Correzioni da madrelingua",
+        "Corsi strutturati per livello"
+      ],
+      "gratis": {
+        "nome": "Duolingo gratuito",
+        "descrizione": "Le stesse lezioni senza abbonamento",
+        "pro": [
+          "Gratis, stessi corsi",
+          "Stessa app e stessi progressi"
+        ],
+        "contro": [
+          "Pubblicità dopo le lezioni",
+          "Vite limitate quando sbagli"
+        ],
+        "sito": "https://www.duolingo.com",
+        "app": "https://apps.apple.com/it/app/id570060128",
+        "android": "https://play.google.com/store/search?q=Duolingo&c=apps"
+      }
+    },
+    {
+      "chiave": "linkedin premium",
+      "alias": [
+        "linkedin"
+      ],
+      "tuo": [
+        "Chi ha visto il tuo profilo",
+        "Messaggi diretti a chiunque"
+      ],
+      "gratis": {
+        "nome": "LinkedIn gratuito",
+        "descrizione": "Profilo gratuito",
+        "pro": [
+          "Profilo, messaggi e candidature gratis",
+          "Rete di contatti professionali"
+        ],
+        "contro": [
+          "Meno dettagli su chi guarda il profilo",
+          "Pochi messaggi a chi non conosci"
+        ],
+        "sito": "https://www.linkedin.com",
+        "android": "https://play.google.com/store/search?q=LinkedIn&c=apps"
+      }
+    },
+    {
+      "chiave": "xbox game pass",
+      "alias": [
+        "game pass"
+      ],
+      "tuo": [
+        "Centinaia di giochi inclusi",
+        "Titoli nuovi subito disponibili"
+      ],
+      "gratis": {
+        "nome": "Epic Games Store",
+        "descrizione": "Giochi gratuiti ogni settimana",
+        "pro": [
+          "Ogni settimana giochi gratis da tenere",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Pochi titoli nuovi o famosi",
+          "Non scegli il gioco"
+        ],
+        "sito": "https://store.epicgames.com",
+        "android": "https://play.google.com/store/search?q=Epic%20Games%20Store&c=apps"
+      }
+    },
+    {
+      "chiave": "telegram premium",
+      "alias": [
+        "telegram"
+      ],
+      "tuo": [
+        "File fino a 4 GB",
+        "Traduzione e funzioni extra"
+      ],
+      "gratis": {
+        "nome": "Telegram gratuito",
+        "descrizione": "Piano gratuito di Telegram",
+        "pro": [
+          "Messaggi e gruppi senza costo",
+          "Cloud per i file"
+        ],
+        "contro": [
+          "File di dimensione più piccola",
+          "Meno funzioni extra"
+        ],
+        "sito": "https://telegram.org",
+        "android": "https://play.google.com/store/search?q=Telegram&c=apps"
+      }
+    },
+    {
+      "chiave": "discord nitro",
+      "alias": [
+        "discord"
+      ],
+      "tuo": [
+        "Video e schermo in alta qualità",
+        "Emoji personalizzate ovunque"
+      ],
+      "gratis": {
+        "nome": "Discord gratuito",
+        "descrizione": "Piano gratuito di Discord",
+        "pro": [
+          "Chat, voce e server gratis",
+          "Facile da usare"
+        ],
+        "contro": [
+          "Video e schermo a qualità più bassa",
+          "Emoji personalizzate solo nei tuoi server"
+        ],
+        "sito": "https://discord.com",
+        "android": "https://play.google.com/store/search?q=Discord&c=apps"
+      }
+    },
+    {
+      "chiave": "mediaset infinity",
+      "alias": [
+        "infinity"
+      ],
+      "tuo": [
+        "Catalogo completo senza pubblicità",
+        "Serie e film in più"
+      ],
+      "gratis": {
+        "nome": "Mediaset Infinity gratuito",
+        "descrizione": "Programmi con pubblicità",
+        "pro": [
+          "Serie e programmi senza abbonamento",
+          "Dirette dei canali Mediaset"
+        ],
+        "contro": [
+          "Pubblicità durante la visione",
+          "Catalogo ridotto"
+        ],
+        "sito": "https://mediasetinfinity.mediaset.it",
+        "android": "https://play.google.com/store/search?q=Mediaset%20Infinity&c=apps"
+      }
+    },
+    {
+      "chiave": "paramount",
+      "alias": [
+        "paramount+"
+      ],
+      "tuo": [
+        "Serie e film del catalogo Paramount",
+        "Anteprime e programmi in più"
+      ],
+      "gratis": {
+        "nome": "RaiPlay",
+        "descrizione": "Film, serie e programmi Rai in streaming",
+        "pro": [
+          "Gratis, serve solo un account",
+          "Tante serie e film italiani"
+        ],
+        "contro": [
+          "Catalogo internazionale più piccolo",
+          "Poche serie in esclusiva"
+        ],
+        "sito": "https://www.raiplay.it",
+        "app": "https://apps.apple.com/it/app/id501323740",
+        "android": "https://play.google.com/store/search?q=RaiPlay&c=apps"
+      }
+    },
+    {
+      "chiave": "tomtom",
+      "tuo": [
+        "Traffico e autovelox in tempo reale",
+        "Mappe sempre aggiornate"
+      ],
+      "gratis": {
+        "nome": "Organic Maps",
+        "descrizione": "Navigazione offline, senza pubblicità",
+        "pro": [
+          "Gratis e senza account",
+          "Mappe offline complete"
+        ],
+        "contro": [
+          "Niente traffico in tempo reale",
+          "Meno avvisi lungo la strada"
+        ],
+        "sito": "https://organicmaps.app",
+        "app": "https://apps.apple.com/it/app/id1567437057",
+        "android": "https://play.google.com/store/search?q=Organic%20Maps&c=apps"
+      }
+    },
+    {
+      "chiave": "alltrails",
+      "alias": [
+        "gaia gps"
+      ],
+      "tuo": [
+        "Mappe e percorsi dettagliati",
+        "Mappe scaricabili offline"
+      ],
+      "gratis": {
+        "nome": "OsmAnd",
+        "descrizione": "Mappe di sentieri offline",
+        "pro": [
+          "Base gratuita, mappe offline",
+          "Dati OpenStreetMap molto dettagliati"
+        ],
+        "contro": [
+          "Meno tracce condivise dalla community",
+          "Uso meno intuitivo"
+        ],
+        "sito": "https://osmand.net",
+        "app": "https://apps.apple.com/it/app/id934850257",
+        "android": "https://play.google.com/store/search?q=OsmAnd&c=apps"
+      }
+    },
+    {
+      "chiave": "trainingpeaks",
+      "tuo": [
+        "Piani di allenamento",
+        "Analisi avanzata dei carichi"
+      ],
+      "gratis": {
+        "nome": "Intervals.icu",
+        "descrizione": "Analisi e piano di allenamento",
+        "pro": [
+          "Gratuito, con supporto volontario",
+          "Analisi complete di potenza"
+        ],
+        "contro": [
+          "Interfaccia più complessa",
+          "Meno coaching automatico"
+        ],
+        "sito": "https://intervals.icu"
+      }
+    },
+    {
+      "chiave": "yazio",
+      "tuo": [
+        "Diario alimentare con calorie",
+        "Ricette e piani pasto"
+      ],
+      "gratis": {
+        "nome": "Cronometer",
+        "descrizione": "Diario alimentare dettagliato",
+        "pro": [
+          "Diario gratuito completo",
+          "Valori nutrizionali molto precisi"
+        ],
+        "contro": [
+          "Alcune funzioni a pagamento",
+          "Meno prodotti italiani"
+        ],
+        "sito": "https://cronometer.com",
+        "app": "https://apps.apple.com/it/app/id1145935738",
+        "android": "https://play.google.com/store/search?q=Cronometer&c=apps"
+      }
+    },
+    {
+      "chiave": "lifesum",
+      "tuo": [
+        "Diario alimentare con calorie",
+        "Ricette e piani pasto"
+      ],
+      "gratis": {
+        "nome": "Cronometer",
+        "descrizione": "Diario alimentare dettagliato",
+        "pro": [
+          "Diario gratuito completo",
+          "Valori nutrizionali molto precisi"
+        ],
+        "contro": [
+          "Alcune funzioni a pagamento",
+          "Meno prodotti italiani"
+        ],
+        "sito": "https://cronometer.com",
+        "app": "https://apps.apple.com/it/app/id1145935738",
+        "android": "https://play.google.com/store/search?q=Cronometer&c=apps"
+      }
+    },
+    {
+      "chiave": "lose it",
+      "tuo": [
+        "Diario alimentare con calorie",
+        "Ricette e piani pasto"
+      ],
+      "gratis": {
+        "nome": "Cronometer",
+        "descrizione": "Diario alimentare dettagliato",
+        "pro": [
+          "Diario gratuito completo",
+          "Valori nutrizionali molto precisi"
+        ],
+        "contro": [
+          "Alcune funzioni a pagamento",
+          "Meno prodotti italiani"
+        ],
+        "sito": "https://cronometer.com",
+        "app": "https://apps.apple.com/it/app/id1145935738",
+        "android": "https://play.google.com/store/search?q=Cronometer&c=apps"
+      }
+    },
+    {
+      "chiave": "mailchimp",
+      "tuo": [
+        "Più contatti e invii",
+        "Modelli e automazioni"
+      ],
+      "gratis": {
+        "nome": "Mailchimp gratuito",
+        "descrizione": "Piano gratuito di Mailchimp",
+        "pro": [
+          "Email a pochi contatti gratis",
+          "Modelli pronti"
+        ],
+        "contro": [
+          "Limite di contatti e invii",
+          "Logo Mailchimp nelle email"
+        ],
+        "sito": "https://mailchimp.com"
+      }
+    },
+    {
+      "chiave": "ynab",
+      "alias": [
+        "you need a budget"
+      ],
+      "tuo": [
+        "Budget collegato alla banca",
+        "Obiettivi di risparmio guidati"
+      ],
+      "gratis": {
+        "nome": "Foglio di calcolo",
+        "descrizione": "Budget fatto da te con Excel o Fogli Google",
+        "pro": [
+          "Gratis e personalizzabile",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Tutto da impostare",
+          "Niente collegamento alla banca"
+        ],
+        "sito": "https://sheets.google.com"
+      }
+    },
+    {
+      "chiave": "goodnotes",
+      "alias": [
+        "notability"
+      ],
+      "tuo": [
+        "Scrittura a mano molto fluida",
+        "Quaderni e PDF annotati"
+      ],
+      "gratis": {
+        "nome": "OneNote",
+        "descrizione": "Quaderni e disegno a mano",
+        "pro": [
+          "Gratis con l’account Microsoft",
+          "Scrittura a mano e quaderni"
+        ],
+        "contro": [
+          "Tratto meno naturale",
+          "Organizzazione meno immediata"
+        ],
+        "sito": "https://www.onenote.com",
+        "android": "https://play.google.com/store/search?q=OneNote&c=apps"
+      }
+    },
+    {
+      "chiave": "freeletics",
+      "alias": [
+        "peloton",
+        "apple fitness",
+        "fitness+"
+      ],
+      "tuo": [
+        "Allenamenti a casa con coach",
+        "Piani su misura"
+      ],
+      "gratis": {
+        "nome": "Nike Training Club",
+        "descrizione": "Allenamenti guidati gratuiti",
+        "pro": [
+          "Allenamenti guidati gratis",
+          "Per tutti i livelli"
+        ],
+        "contro": [
+          "Meno personalizzazione del piano",
+          "Pochi programmi a lungo termine"
+        ],
+        "sito": "https://www.nike.com/it/ntc-app",
+        "android": "https://play.google.com/store/search?q=Nike%20Training%20Club&c=apps"
+      }
+    },
+    {
+      "chiave": "runna",
+      "alias": [
+        "runkeeper"
+      ],
+      "tuo": [
+        "Piani di corsa su misura",
+        "Allenamenti guidati"
+      ],
+      "gratis": {
+        "nome": "Nike Run Club",
+        "descrizione": "Corsa guidata gratuita",
+        "pro": [
+          "Corse guidate e piani gratis",
+          "Traccia i percorsi con il GPS"
+        ],
+        "contro": [
+          "Meno analisi degli allenamenti",
+          "Piani meno personalizzati"
+        ],
+        "sito": "https://www.nike.com/it/nrc-app",
+        "android": "https://play.google.com/store/search?q=Nike%20Run%20Club&c=apps"
+      }
+    },
+    {
+      "chiave": "discovery+",
+      "alias": [
+        "hbo max",
+        "rakuten tv",
+        "chili",
+        "timvision",
+        "curiosity"
+      ],
+      "tuo": [
+        "Serie, film e documentari",
+        "Catalogo in streaming"
+      ],
+      "gratis": {
+        "nome": "RaiPlay",
+        "descrizione": "Film, serie e programmi Rai in streaming",
+        "pro": [
+          "Gratis, serve solo un account",
+          "Tante serie e film italiani"
+        ],
+        "contro": [
+          "Catalogo internazionale più piccolo",
+          "Poche serie in esclusiva"
+        ],
+        "sito": "https://www.raiplay.it",
+        "app": "https://apps.apple.com/it/app/id501323740",
+        "android": "https://play.google.com/store/search?q=RaiPlay&c=apps"
+      }
+    },
+    {
+      "chiave": "qobuz",
+      "alias": [
+        "napster"
+      ],
+      "tuo": [
+        "Musica in alta qualità",
+        "Brani scaricabili offline"
+      ],
+      "gratis": {
+        "nome": "YouTube Music gratuito",
+        "descrizione": "Musica con pubblicità",
+        "pro": [
+          "Gratis con l’account Google",
+          "Enorme catalogo di video e remix"
+        ],
+        "contro": [
+          "Pubblicità tra un brano e l’altro",
+          "Niente ascolto a schermo spento"
+        ],
+        "sito": "https://music.youtube.com",
+        "android": "https://play.google.com/store/search?q=YouTube%20Music&c=apps"
+      }
+    },
+    {
+      "chiave": "soundcloud",
+      "tuo": [
+        "Catalogo completo e senza pubblicità",
+        "Ascolto offline"
+      ],
+      "gratis": {
+        "nome": "SoundCloud gratuito",
+        "descrizione": "Musica con pubblicità",
+        "pro": [
+          "Brani di artisti emergenti gratis",
+          "Remix e brani non su altre app"
+        ],
+        "contro": [
+          "Pubblicità tra un brano e l’altro",
+          "Meno brani di artisti famosi"
+        ],
+        "sito": "https://soundcloud.com",
+        "android": "https://play.google.com/store/search?q=SoundCloud&c=apps"
+      }
+    },
+    {
+      "chiave": "repubblica",
+      "alias": [
+        "corriere",
+        "il sole 24 ore",
+        "la stampa"
+      ],
+      "tuo": [
+        "Giornale completo e archivio",
+        "Approfondimenti e inchieste"
+      ],
+      "gratis": {
+        "nome": "ANSA e Rai News",
+        "descrizione": "Notizie gratuite",
+        "pro": [
+          "Notizie aggiornate gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Pochi approfondimenti e inchieste",
+          "Con un po’ di pubblicità"
+        ],
+        "sito": "https://www.ansa.it",
+        "android": "https://play.google.com/store/search?q=ANSA&c=apps"
+      }
+    },
+    {
+      "chiave": "financial times",
+      "alias": [
+        "the economist",
+        "new york times",
+        "washington post",
+        "wall street journal"
+      ],
+      "tuo": [
+        "Articoli e analisi senza limiti",
+        "Archivio completo"
+      ],
+      "gratis": {
+        "nome": "BBC News",
+        "descrizione": "Notizie internazionali gratuite",
+        "pro": [
+          "Notizie dal mondo gratis",
+          "Aggiornamenti in tempo reale"
+        ],
+        "contro": [
+          "Meno analisi e inchieste",
+          "Per lo più in inglese"
+        ],
+        "sito": "https://www.bbc.com/news",
+        "android": "https://play.google.com/store/search?q=BBC%20News&c=apps"
+      }
+    },
+    {
+      "chiave": "bear",
+      "alias": [
+        "ulysses",
+        "standard notes"
+      ],
+      "tuo": [
+        "Scrittura curata e ordinata",
+        "Sincronizzazione tra dispositivi"
+      ],
+      "gratis": {
+        "nome": "Google Keep",
+        "descrizione": "Note e liste gratuite",
+        "pro": [
+          "Gratis con l’account Google",
+          "Note e liste veloci"
+        ],
+        "contro": [
+          "Poca formattazione del testo",
+          "Note non collegate tra loro"
+        ],
+        "sito": "https://keep.google.com",
+        "android": "https://play.google.com/store/search?q=Google%20Keep&c=apps"
+      }
+    },
+    {
+      "chiave": "fantastical",
+      "alias": [
+        "busycal"
+      ],
+      "tuo": [
+        "Eventi scritti a parole",
+        "Viste e calendari avanzati"
+      ],
+      "gratis": {
+        "nome": "Google Calendar",
+        "descrizione": "Calendario gratuito",
+        "pro": [
+          "Gratis, su tutti i dispositivi",
+          "Condivisione con altri calendari"
+        ],
+        "contro": [
+          "Meno viste personalizzabili",
+          "Eventi non scritti a parole"
+        ],
+        "sito": "https://calendar.google.com",
+        "android": "https://play.google.com/store/search?q=Google%20Calendar&c=apps"
+      }
+    },
+    {
+      "chiave": "ticktick",
+      "alias": [
+        "any.do",
+        "omnifocus"
+      ],
+      "tuo": [
+        "Attività, calendario e abitudini",
+        "Promemoria avanzati"
+      ],
+      "gratis": {
+        "nome": "Todoist gratuito",
+        "descrizione": "Piano gratuito di Todoist",
+        "pro": [
+          "Attività e progetti base gratis",
+          "Sincronizza telefono e computer"
+        ],
+        "contro": [
+          "Limite di progetti attivi",
+          "Meno funzioni del piano Pro"
+        ],
+        "sito": "https://todoist.com",
+        "android": "https://play.google.com/store/search?q=Todoist&c=apps"
+      }
+    },
+    {
+      "chiave": "clickup",
+      "tuo": [
+        "Più spazio, automazioni e viste",
+        "Progetti per i team"
+      ],
+      "gratis": {
+        "nome": "ClickUp gratuito",
+        "descrizione": "Piano gratuito di ClickUp",
+        "pro": [
+          "Attività e progetti gratis",
+          "Più viste di lavoro"
+        ],
+        "contro": [
+          "Spazio e automazioni limitati",
+          "Tante funzioni, un po’ complesso"
+        ],
+        "sito": "https://clickup.com",
+        "android": "https://play.google.com/store/search?q=ClickUp&c=apps"
+      }
+    },
+    {
+      "chiave": "airtable",
+      "alias": [
+        "smartsheet"
+      ],
+      "tuo": [
+        "Database e viste collegate",
+        "Automazioni tra le tabelle"
+      ],
+      "gratis": {
+        "nome": "Foglio di calcolo",
+        "descrizione": "Budget fatto da te con Excel o Fogli Google",
+        "pro": [
+          "Gratis e personalizzabile",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Tutto da impostare",
+          "Niente collegamento alla banca"
+        ],
+        "sito": "https://sheets.google.com"
+      }
+    },
+    {
+      "chiave": "slack",
+      "tuo": [
+        "Cronologia dei messaggi completa",
+        "Tante integrazioni"
+      ],
+      "gratis": {
+        "nome": "Slack gratuito",
+        "descrizione": "Piano gratuito di Slack",
+        "pro": [
+          "Chat di gruppo gratis",
+          "Canali e messaggi diretti"
+        ],
+        "contro": [
+          "Cronologia dei messaggi limitata",
+          "Poche integrazioni"
+        ],
+        "sito": "https://slack.com",
+        "android": "https://play.google.com/store/search?q=Slack&c=apps"
+      }
+    },
+    {
+      "chiave": "webex",
+      "alias": [
+        "gotomeeting"
+      ],
+      "tuo": [
+        "Riunioni lunghe e registrate",
+        "Strumenti per webinar"
+      ],
+      "gratis": {
+        "nome": "Jitsi Meet",
+        "descrizione": "Videochiamate gratuite e open source",
+        "pro": [
+          "Gratis, senza account",
+          "Funziona dal browser"
+        ],
+        "contro": [
+          "Qualità variabile con molti partecipanti",
+          "Meno funzioni per i webinar"
+        ],
+        "sito": "https://meet.jit.si",
+        "android": "https://play.google.com/store/search?q=Jitsi%20Meet&c=apps"
+      }
+    },
+    {
+      "chiave": "pdf expert",
+      "alias": [
+        "smallpdf",
+        "ilovepdf",
+        "acrobat",
+        "foxit"
+      ],
+      "tuo": [
+        "Strumenti completi per i PDF",
+        "Firma e archivio nel cloud"
+      ],
+      "gratis": {
+        "nome": "PDFgear",
+        "descrizione": "Editor PDF gratuito",
+        "pro": [
+          "Gratis, senza limiti di pagine",
+          "Modifica, unisce e comprime i PDF",
+          "Riconoscimento del testo (OCR)"
+        ],
+        "contro": [
+          "Meno strumenti di firma e archivio cloud",
+          "Interfaccia più essenziale"
+        ],
+        "sito": "https://www.pdfgear.com",
+        "app": "https://apps.apple.com/it/app/id6465897558",
+        "android": "https://play.google.com/store/search?q=PDFgear&c=apps"
+      }
+    },
+    {
+      "chiave": "here wego",
+      "alias": [
+        "copilot gps"
+      ],
+      "tuo": [
+        "Navigazione con traffico",
+        "Avvisi lungo la strada"
+      ],
+      "gratis": {
+        "nome": "Organic Maps",
+        "descrizione": "Navigazione offline, senza pubblicità",
+        "pro": [
+          "Gratis e senza account",
+          "Mappe offline complete"
+        ],
+        "contro": [
+          "Niente traffico in tempo reale",
+          "Meno avvisi lungo la strada"
+        ],
+        "sito": "https://organicmaps.app",
+        "app": "https://apps.apple.com/it/app/id1567437057",
+        "android": "https://play.google.com/store/search?q=Organic%20Maps&c=apps"
+      }
+    },
+    {
+      "chiave": "keeper",
+      "alias": [
+        "roboform",
+        "enpass"
+      ],
+      "tuo": [
+        "Gestione sicura delle password",
+        "Compilazione automatica"
+      ],
+      "gratis": {
+        "nome": "Bitwarden",
+        "descrizione": "Gestore di password open source",
+        "pro": [
+          "Gratis, con sincronizzazione illimitata",
+          "Codice aperto e verificabile"
+        ],
+        "contro": [
+          "Interfaccia meno rifinita",
+          "Funzioni familiari a pagamento"
+        ],
+        "sito": "https://bitwarden.com",
+        "app": "https://apps.apple.com/it/app/id1137397744",
+        "android": "https://play.google.com/store/search?q=Bitwarden&c=apps"
+      }
+    },
+    {
+      "chiave": "private internet access",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "hotspot shield",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "tunnelbear",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "windscribe",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "ipvanish",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "vyprvpn",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "adguard",
+      "tuo": [
+        "Tanti server in molti paesi",
+        "Funzioni extra di sicurezza"
+      ],
+      "gratis": {
+        "nome": "Proton VPN gratuita",
+        "descrizione": "VPN senza limiti di dati",
+        "pro": [
+          "Gratis e senza limite di traffico",
+          "Nessuna pubblicità"
+        ],
+        "contro": [
+          "Pochi server tra cui scegliere",
+          "Velocità più bassa"
+        ],
+        "sito": "https://protonvpn.com",
+        "app": "https://apps.apple.com/it/app/id1437005085",
+        "android": "https://play.google.com/store/search?q=Proton%20VPN&c=apps"
+      }
+    },
+    {
+      "chiave": "pcloud",
+      "alias": [
+        "idrive"
+      ],
+      "tuo": [
+        "Più spazio online",
+        "Backup e condivisione"
+      ],
+      "gratis": {
+        "nome": "Google Drive",
+        "descrizione": "Spazio online gratuito",
+        "pro": [
+          "15 GB gratis con l’account Google",
+          "Documenti e Fogli già integrati"
+        ],
+        "contro": [
+          "Spazio diviso con Gmail e Foto",
+          "Meno comodo per le cartelle del PC"
+        ],
+        "sito": "https://drive.google.com",
+        "android": "https://play.google.com/store/search?q=Google%20Drive&c=apps"
+      }
+    },
+    {
+      "chiave": "squarespace",
+      "alias": [
+        "wix",
+        "weebly",
+        "wordpress"
+      ],
+      "tuo": [
+        "Siti curati con più strumenti",
+        "Dominio personalizzato"
+      ],
+      "gratis": {
+        "nome": "Google Sites",
+        "descrizione": "Sito web gratuito",
+        "pro": [
+          "Gratis con l’account Google",
+          "Semplice da creare"
+        ],
+        "contro": [
+          "Poco personalizzabile",
+          "Indirizzo con il nome di Google"
+        ],
+        "sito": "https://sites.google.com"
+      }
+    },
+    {
+      "chiave": "vsco",
+      "alias": [
+        "picsart",
+        "facetune"
+      ],
+      "tuo": [
+        "Filtri e ritocchi avanzati",
+        "Strumenti extra"
+      ],
+      "gratis": {
+        "nome": "Snapseed",
+        "descrizione": "Ritocco foto gratuito di Google",
+        "pro": [
+          "Gratis, con strumenti avanzati",
+          "Ritocchi mirati con un tocco"
+        ],
+        "contro": [
+          "Niente catalogo delle foto",
+          "Poco comodo per tante foto insieme"
+        ],
+        "android": "https://play.google.com/store/search?q=Snapseed&c=apps"
+      }
+    },
+    {
+      "chiave": "shutterstock",
+      "alias": [
+        "adobe stock",
+        "getty",
+        "istock",
+        "freepik"
+      ],
+      "tuo": [
+        "Milioni di immagini e video",
+        "Licenze per uso professionale"
+      ],
+      "gratis": {
+        "nome": "Unsplash e Pexels",
+        "descrizione": "Foto gratuite",
+        "pro": [
+          "Foto gratis, anche per uso commerciale",
+          "Nessun account per scaricare"
+        ],
+        "contro": [
+          "Meno scelta di foto specifiche",
+          "Foto già molto usate"
+        ],
+        "sito": "https://unsplash.com"
+      }
+    },
+    {
+      "chiave": "ea play",
+      "alias": [
+        "ubisoft+"
+      ],
+      "tuo": [
+        "Catalogo di giochi incluso",
+        "Giochi nuovi al lancio"
+      ],
+      "gratis": {
+        "nome": "Epic Games Store",
+        "descrizione": "Giochi gratuiti ogni settimana",
+        "pro": [
+          "Ogni settimana giochi gratis da tenere",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Pochi titoli nuovi o famosi",
+          "Non scegli il gioco"
+        ],
+        "sito": "https://store.epicgames.com",
+        "android": "https://play.google.com/store/search?q=Epic%20Games%20Store&c=apps"
+      }
+    },
+    {
+      "chiave": "geforce now",
+      "tuo": [
+        "Sessioni lunghe e senza attesa",
+        "Grafica al massimo"
+      ],
+      "gratis": {
+        "nome": "GeForce NOW gratuito",
+        "descrizione": "Giochi in streaming",
+        "pro": [
+          "Gioca in streaming gratis",
+          "Nessun computer potente"
+        ],
+        "contro": [
+          "Sessioni limitate a un’ora",
+          "Può esserci coda d’attesa"
+        ],
+        "sito": "https://www.nvidia.com/it-it/geforce-now",
+        "android": "https://play.google.com/store/search?q=GeForce%20NOW&c=apps"
+      }
+    },
+    {
+      "chiave": "coursera",
+      "alias": [
+        "skillshare",
+        "udemy",
+        "linkedin learning",
+        "brilliant"
+      ],
+      "tuo": [
+        "Corsi di molti argomenti",
+        "Certificati e percorsi"
+      ],
+      "gratis": {
+        "nome": "Khan Academy",
+        "descrizione": "Lezioni gratuite",
+        "pro": [
+          "Lezioni gratis di scuola e università",
+          "Senza pubblicità"
+        ],
+        "contro": [
+          "Niente certificati riconosciuti",
+          "Pochi corsi professionali"
+        ],
+        "sito": "https://it.khanacademy.org",
+        "android": "https://play.google.com/store/search?q=Khan%20Academy&c=apps"
+      }
+    },
+    {
+      "chiave": "rosetta stone",
+      "alias": [
+        "mondly",
+        "memrise",
+        "pimsleur",
+        "lingodeer"
+      ],
+      "tuo": [
+        "Corsi strutturati per livello",
+        "Lezioni di conversazione"
+      ],
+      "gratis": {
+        "nome": "Duolingo gratuito",
+        "descrizione": "Le stesse lezioni senza abbonamento",
+        "pro": [
+          "Gratis, stessi corsi",
+          "Stessa app e stessi progressi"
+        ],
+        "contro": [
+          "Pubblicità dopo le lezioni",
+          "Vite limitate quando sbagli"
+        ],
+        "sito": "https://www.duolingo.com",
+        "app": "https://apps.apple.com/it/app/id570060128",
+        "android": "https://play.google.com/store/search?q=Duolingo&c=apps"
+      }
+    },
+    {
+      "chiave": "lingokids",
+      "alias": [
+        "abcmouse"
+      ],
+      "tuo": [
+        "Giochi educativi per bambini",
+        "Percorsi per età"
+      ],
+      "gratis": {
+        "nome": "YouTube Kids",
+        "descrizione": "Video per bambini",
+        "pro": [
+          "Video per bambini gratis",
+          "Controlli per i genitori"
+        ],
+        "contro": [
+          "Pubblicità",
+          "Contenuti da selezionare"
+        ],
+        "sito": "https://www.youtubekids.com",
+        "android": "https://play.google.com/store/search?q=YouTube%20Kids&c=apps"
+      }
+    },
+    {
+      "chiave": "monarch",
+      "alias": [
+        "copilot money"
+      ],
+      "tuo": [
+        "Budget collegato alla banca",
+        "Obiettivi e previsioni"
+      ],
+      "gratis": {
+        "nome": "Foglio di calcolo",
+        "descrizione": "Budget fatto da te con Excel o Fogli Google",
+        "pro": [
+          "Gratis e personalizzabile",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Tutto da impostare",
+          "Niente collegamento alla banca"
+        ],
+        "sito": "https://sheets.google.com"
+      }
+    },
+    {
+      "chiave": "revolut",
+      "tuo": [
+        "Più cambio senza commissioni",
+        "Assicurazioni e sconti"
+      ],
+      "gratis": {
+        "nome": "Revolut Standard",
+        "descrizione": "Conto gratuito",
+        "pro": [
+          "Conto e carta senza canone",
+          "Pagamenti e cambio base"
+        ],
+        "contro": [
+          "Meno cambio senza commissioni",
+          "Meno assicurazioni e sconti"
+        ],
+        "sito": "https://www.revolut.com",
+        "android": "https://play.google.com/store/search?q=Revolut&c=apps"
+      }
+    },
+    {
+      "chiave": "n26",
+      "tuo": [
+        "Più servizi e assicurazioni",
+        "Prelievi senza limiti"
+      ],
+      "gratis": {
+        "nome": "N26 Standard",
+        "descrizione": "Conto gratuito",
+        "pro": [
+          "Conto senza canone",
+          "App semplice"
+        ],
+        "contro": [
+          "Meno prelievi gratuiti",
+          "Meno servizi extra"
+        ],
+        "sito": "https://n26.com",
+        "android": "https://play.google.com/store/search?q=N26&c=apps"
+      }
+    },
+    {
+      "chiave": "ring protect",
+      "tuo": [
+        "Registrazioni nel cloud",
+        "Avvisi di movimento e persone"
+      ],
+      "gratis": {
+        "nome": "Registrazione su scheda microSD",
+        "descrizione": "Salvi i video nella telecamera",
+        "pro": [
+          "Gratis, niente cloud",
+          "I video restano a casa tua"
+        ],
+        "contro": [
+          "Video persi se la rubano",
+          "Niente archivio fuori casa"
+        ]
+      }
+    },
+    {
+      "chiave": "arlo",
+      "tuo": [
+        "Registrazioni nel cloud",
+        "Avvisi di movimento e persone"
+      ],
+      "gratis": {
+        "nome": "Registrazione su scheda microSD",
+        "descrizione": "Salvi i video nella telecamera",
+        "pro": [
+          "Gratis, niente cloud",
+          "I video restano a casa tua"
+        ],
+        "contro": [
+          "Video persi se la rubano",
+          "Niente archivio fuori casa"
+        ]
+      }
+    },
+    {
+      "chiave": "blink",
+      "tuo": [
+        "Registrazioni nel cloud",
+        "Avvisi di movimento e persone"
+      ],
+      "gratis": {
+        "nome": "Registrazione su scheda microSD",
+        "descrizione": "Salvi i video nella telecamera",
+        "pro": [
+          "Gratis, niente cloud",
+          "I video restano a casa tua"
+        ],
+        "contro": [
+          "Video persi se la rubano",
+          "Niente archivio fuori casa"
+        ]
+      }
+    },
+    {
+      "chiave": "nest aware",
+      "tuo": [
+        "Registrazioni nel cloud",
+        "Avvisi di movimento e persone"
+      ],
+      "gratis": {
+        "nome": "Registrazione su scheda microSD",
+        "descrizione": "Salvi i video nella telecamera",
+        "pro": [
+          "Gratis, niente cloud",
+          "I video restano a casa tua"
+        ],
+        "contro": [
+          "Video persi se la rubano",
+          "Niente archivio fuori casa"
+        ]
+      }
+    },
+    {
+      "chiave": "wyze cam",
+      "tuo": [
+        "Registrazioni nel cloud",
+        "Avvisi di movimento e persone"
+      ],
+      "gratis": {
+        "nome": "Registrazione su scheda microSD",
+        "descrizione": "Salvi i video nella telecamera",
+        "pro": [
+          "Gratis, niente cloud",
+          "I video restano a casa tua"
+        ],
+        "contro": [
+          "Video persi se la rubano",
+          "Niente archivio fuori casa"
+        ]
+      }
+    },
+    {
+      "chiave": "eufy",
+      "tuo": [
+        "Registrazioni nel cloud",
+        "Avvisi di movimento e persone"
+      ],
+      "gratis": {
+        "nome": "Registrazione su scheda microSD",
+        "descrizione": "Salvi i video nella telecamera",
+        "pro": [
+          "Gratis, niente cloud",
+          "I video restano a casa tua"
+        ],
+        "contro": [
+          "Video persi se la rubano",
+          "Niente archivio fuori casa"
+        ]
+      }
+    },
+    {
+      "chiave": "tinder",
+      "tuo": [
+        "Like illimitati",
+        "Più visibilità"
+      ],
+      "gratis": {
+        "nome": "Tinder gratuito",
+        "descrizione": "Piano gratuito di Tinder",
+        "pro": [
+          "Profili e messaggi gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Like giornalieri limitati",
+          "Pubblicità"
+        ],
+        "sito": "https://tinder.com",
+        "android": "https://play.google.com/store/search?q=Tinder&c=apps"
+      }
+    },
+    {
+      "chiave": "bumble",
+      "tuo": [
+        "Più visibilità",
+        "Funzioni extra"
+      ],
+      "gratis": {
+        "nome": "Bumble gratuito",
+        "descrizione": "Piano gratuito di Bumble",
+        "pro": [
+          "Profili e chat gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Meno funzioni extra",
+          "Pochi vantaggi"
+        ],
+        "sito": "https://bumble.com",
+        "android": "https://play.google.com/store/search?q=Bumble&c=apps"
+      }
+    },
+    {
+      "chiave": "hinge",
+      "tuo": [
+        "Like illimitati",
+        "Più filtri"
+      ],
+      "gratis": {
+        "nome": "Hinge gratuito",
+        "descrizione": "Piano gratuito di Hinge",
+        "pro": [
+          "Profili e messaggi gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Like giornalieri limitati",
+          "Meno filtri"
+        ],
+        "sito": "https://hinge.co",
+        "android": "https://play.google.com/store/search?q=Hinge&c=apps"
+      }
+    },
+    {
+      "chiave": "badoo",
+      "tuo": [
+        "Più visibilità",
+        "Funzioni extra"
+      ],
+      "gratis": {
+        "nome": "Badoo gratuito",
+        "descrizione": "Piano gratuito di Badoo",
+        "pro": [
+          "Profili e chat gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Meno funzioni extra",
+          "Pubblicità"
+        ],
+        "sito": "https://badoo.com",
+        "android": "https://play.google.com/store/search?q=Badoo&c=apps"
+      }
+    },
+    {
+      "chiave": "x premium",
+      "alias": [
+        "twitter blue"
+      ],
+      "tuo": [
+        "Post più lunghi e modificabili",
+        "Meno pubblicità"
+      ],
+      "gratis": {
+        "nome": "X gratuito",
+        "descrizione": "Piano gratuito di X",
+        "pro": [
+          "Tutti i post e le conversazioni",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Post più brevi",
+          "Più pubblicità"
+        ],
+        "sito": "https://x.com",
+        "android": "https://play.google.com/store/search?q=X&c=apps"
+      }
+    },
+    {
+      "chiave": "reddit premium",
+      "tuo": [
+        "Meno pubblicità",
+        "Avatar e funzioni extra"
+      ],
+      "gratis": {
+        "nome": "Reddit gratuito",
+        "descrizione": "Piano gratuito di Reddit",
+        "pro": [
+          "Tutte le community gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Pubblicità",
+          "Niente avatar esclusivi"
+        ],
+        "sito": "https://www.reddit.com",
+        "android": "https://play.google.com/store/search?q=Reddit&c=apps"
+      }
+    },
+    {
+      "chiave": "snapchat+",
+      "tuo": [
+        "Funzioni extra e personalizzazione",
+        "Anteprime e novità"
+      ],
+      "gratis": {
+        "nome": "Snapchat gratuito",
+        "descrizione": "Piano gratuito di Snapchat",
+        "pro": [
+          "Chat e storie gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Niente funzioni esclusive",
+          "Poca personalizzazione"
+        ],
+        "sito": "https://www.snapchat.com",
+        "android": "https://play.google.com/store/search?q=Snapchat&c=apps"
+      }
+    },
+    {
+      "chiave": "le chat",
+      "alias": [
+        "mistral"
+      ],
+      "tuo": [
+        "Più messaggi e funzioni",
+        "Modelli più potenti"
+      ],
+      "gratis": {
+        "nome": "Le Chat gratuito",
+        "descrizione": "Assistente AI di Mistral",
+        "pro": [
+          "Assistente AI europeo gratis",
+          "Funziona dal browser"
+        ],
+        "contro": [
+          "Limite di messaggi",
+          "Meno funzioni del piano Pro"
+        ],
+        "sito": "https://chat.mistral.ai",
+        "android": "https://play.google.com/store/search?q=Le%20Chat&c=apps"
+      }
+    },
+    {
+      "chiave": "jetbrains",
+      "tuo": [
+        "Strumenti di sviluppo integrati",
+        "Analisi del codice avanzata"
+      ],
+      "gratis": {
+        "nome": "Visual Studio Code",
+        "descrizione": "Editor di codice gratuito",
+        "pro": [
+          "Gratis e a codice aperto",
+          "Estensioni per ogni linguaggio"
+        ],
+        "contro": [
+          "Meno funzioni integrate",
+          "Da configurare"
+        ],
+        "sito": "https://code.visualstudio.com"
+      }
+    },
+    {
+      "chiave": "google workspace",
+      "tuo": [
+        "Email e dominio aziendale",
+        "Più spazio condiviso"
+      ],
+      "gratis": {
+        "nome": "Account Google gratuito",
+        "descrizione": "Gmail, Drive e Documenti",
+        "pro": [
+          "Gmail, Drive e Documenti gratis",
+          "Nessun abbonamento"
+        ],
+        "contro": [
+          "Niente indirizzo aziendale",
+          "Meno spazio per i team"
+        ],
+        "sito": "https://www.google.com/account/about"
+      }
+    },
+    {
+      "chiave": "carrot weather",
+      "alias": [
+        "windy"
+      ],
+      "tuo": [
+        "Previsioni e radar dettagliati",
+        "Avvisi personalizzati"
+      ],
+      "gratis": {
+        "nome": "Meteo del telefono",
+        "descrizione": "App già installata",
+        "pro": [
+          "Gratis e già installata",
+          "Previsioni e radar base"
+        ],
+        "contro": [
+          "Meno mappe avanzate",
+          "Meno avvisi personalizzati"
+        ]
       }
     }
   ]
