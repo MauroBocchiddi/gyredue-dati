@@ -1,6 +1,6 @@
 {
-  "versione": 6,
-  "aggiornato": "2026-12-16",
+  "versione": 7,
+  "aggiornato": "2026-12-19",
   "nota": "Prezzi indicativi: verifica prima di cambiare.",
   "servizi": [
     {
@@ -178,8 +178,8 @@
       "menoCaro": {
         "nome": "Bitwarden Premium",
         "descrizione": "Stesso tipo di servizio, molto più economico",
-        "allAnno": 10,
-        "prezzo": "circa 10 € all’anno",
+        "allAnno": 20,
+        "prezzo": "circa 20 € all’anno",
         "pro": [
           "Sincronizzazione illimitata",
           "Autenticatore e controllo delle password"
@@ -1350,8 +1350,8 @@
       "menoCaro": {
         "nome": "Bitwarden Premium",
         "descrizione": "Stesso tipo di servizio, molto più economico",
-        "allAnno": 10,
-        "prezzo": "circa 10 € all’anno",
+        "allAnno": 20,
+        "prezzo": "circa 20 € all’anno",
         "pro": [
           "Sincronizzazione illimitata",
           "Autenticatore e controllo delle password"
@@ -1389,8 +1389,8 @@
       "menoCaro": {
         "nome": "Bitwarden Premium",
         "descrizione": "Stesso tipo di servizio, molto più economico",
-        "allAnno": 10,
-        "prezzo": "circa 10 € all’anno",
+        "allAnno": 20,
+        "prezzo": "circa 20 € all’anno",
         "pro": [
           "Sincronizzazione illimitata",
           "Autenticatore e controllo delle password"
@@ -1428,8 +1428,8 @@
       "menoCaro": {
         "nome": "Bitwarden Premium",
         "descrizione": "Stesso tipo di servizio, molto più economico",
-        "allAnno": 10,
-        "prezzo": "circa 10 € all’anno",
+        "allAnno": 20,
+        "prezzo": "circa 20 € all’anno",
         "pro": [
           "Sincronizzazione illimitata",
           "Autenticatore e controllo delle password"
